@@ -8,6 +8,7 @@
 | [0015-3sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/ROHAN3183/leetcode_string/tree/main/0031-next-permutation/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0040-combination-sum-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0040-combination-sum-ii/) | Medium |
 | [0042-trapping-rain-water](https://github.com/ROHAN3183/leetcode_string/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/ROHAN3183/leetcode_string/tree/main/0046-permutations/) | Medium |
@@ -577,6 +578,7 @@
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0040-combination-sum-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/ROHAN3183/leetcode_string/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/ROHAN3183/leetcode_string/tree/main/0078-subsets/) | Medium |

@@ -5,20 +5,21 @@ class Solution {
         result = new ArrayList<>();
         List<Integer> list = new ArrayList<>();
         Arrays.sort(nums);
-        dfs(nums, list, 0);
+        dfs(nums, 0, list);
         return result;
     }
 
-    void dfs(int[] nums, List<Integer> list, int idx) {
+    void dfs(int[] arr, int idx, List<Integer> list) {
         result.add(new ArrayList<>(list));
-        for (int i = idx; i < nums.length; i++) {
-            if (i > idx && nums[i - 1] == nums[i]) {
+        for (int i = idx; i < arr.length; i++) {
+            if (i > idx && arr[i - 1] == arr[i]) {
                 continue;
             }
-            list.add(nums[i]);
-            dfs(nums, list, i + 1);
+            list.add(arr[i]);
+            dfs(arr, i + 1, list);
             list.remove(list.size() - 1);
 
         }
+        return;
     }
 }

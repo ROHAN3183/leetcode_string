@@ -1,36 +1,28 @@
 class Solution {
     int totalSum = 0;
-    Integer[][] dp;
+    Boolean[][] dp;
 
     public boolean canPartition(int[] nums) {
-        int n = nums.length;
-        for (int i = 0; i < n; i++) {
-            totalSum += nums[i];
+        for (int s : nums) {
+            totalSum += s;
         }
-        dp = new Integer[n][totalSum / 2 + 1];
-        if (totalSum % 2 != 0) {
-            return false;
-        }
-        if (dfs(nums, 0, totalSum / 2) == 1) {
-            return true;
-        }
-        return false;
+        dp = new Boolean[nums.length][totalSum+1];
+        return dfs(nums, 0, 0);
     }
 
-    int dfs(int[] nums, int idx, int target) {
-        if (target == 0) {
-            return 1;
+    boolean dfs(int[] nums, int idx, int sum) {
+        if (idx == nums.length) {
+            if (sum * 2 == totalSum) {
+                return true;
+            }
+            return false;
         }
-        if (idx >= nums.length || target < 0) {
-            return 0;
+        if (dp[idx][sum]!=null) {
+            return dp[idx][sum];
         }
-        if (dp[idx][target] != null) {
-            return dp[idx][target];
-        }
+        boolean take = dfs(nums, idx + 1, sum + nums[idx]);
+        boolean nottake = dfs(nums, idx + 1, sum);
 
-        int take = dfs(nums, idx + 1, target - nums[idx]);
-        int nottake = dfs(nums, idx + 1, target);
-
-        return dp[idx][target] = Math.max(take, nottake);
+        return dp[idx][sum] = take || nottake;
     }
 }

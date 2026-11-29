@@ -4,18 +4,19 @@ class Solution {
     public List<List<Integer>> subsets(int[] nums) {
         result = new ArrayList<>();
         List<Integer> list = new ArrayList<>();
-        dfs(nums, 0, list);
+        dfs(nums, list, 0);
         return result;
     }
 
-    void dfs(int[] nums, int idx, List<Integer> ans) {
-        result.add(new ArrayList<>(ans));
-
-        for (int i = idx; i < nums.length; i++) {
-            ans.add(nums[i]);
-            dfs(nums, i + 1, ans);
-            ans.remove(ans.size() - 1);
+    void dfs(int[] nums, List<Integer> list, int idx) {
+        if (idx >= nums.length) {
+            result.add(new ArrayList<>(list));
+            return;
         }
+        list.add(nums[idx]);
+        dfs(nums, list, idx + 1);
+        list.remove(list.size() - 1);
+        dfs(nums, list, idx + 1);
         return;
     }
 }

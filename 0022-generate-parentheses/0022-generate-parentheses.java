@@ -1,25 +1,28 @@
 class Solution {
-    public List<String> generateParenthesis(int n) {
-        List<String> result = new ArrayList<>();
-        String ans = "";
-        combination(result, ans, n, 0, 0);
-        return result;
+    List<String> result;
 
+    public List<String> generateParenthesis(int n) {
+        result = new ArrayList<>();
+        StringBuilder str = new StringBuilder();
+        dfs(n, str, n, n);
+        return result;
     }
 
-    void combination(List<String> result, String ans, int n, int open, int close) {
-        if (ans.length() == 2 * n) {
-            result.add(ans);
+    void dfs(int n, StringBuilder str, int open, int close) {
+        if (str.length() == 2 * n) {
+            result.add(str.toString());
             return;
-
         }
-
-        if (open < n) {
-            combination(result, ans + '(', n, open + 1, close);
+        if (open > 0) {
+            str.append("(");
+            dfs(n, str, open - 1, close);
+            str.deleteCharAt(str.length() - 1);
         }
-        if (close < open) {
-            combination(result, ans + ')', n, open, close + 1);
+        if (open < close) {
+            str.append(")");
+            dfs(n, str, open, close - 1);
+            str.deleteCharAt(str.length() - 1);
         }
-
+        return;
     }
 }

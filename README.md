@@ -21,6 +21,7 @@
 | [0057-insert-interval](https://github.com/ROHAN3183/leetcode_string/tree/main/0057-insert-interval/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0078-subsets](https://github.com/ROHAN3183/leetcode_string/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
 | [0088-merge-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0090-subsets-ii/) | Medium |
 | [0118-pascals-triangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0118-pascals-triangle/) | Easy |
@@ -88,6 +89,7 @@
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/ROHAN3183/leetcode_string/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
 | [0130-surrounded-regions](https://github.com/ROHAN3183/leetcode_string/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/ROHAN3183/leetcode_string/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/0542-01-matrix/) | Medium |
@@ -179,6 +181,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/ROHAN3183/leetcode_string/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0022-generate-parentheses](https://github.com/ROHAN3183/leetcode_string/tree/main/0022-generate-parentheses/) | Medium |
 | [0076-minimum-window-substring](https://github.com/ROHAN3183/leetcode_string/tree/main/0076-minimum-window-substring/) | Hard |
+| [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
 | [0125-valid-palindrome](https://github.com/ROHAN3183/leetcode_string/tree/main/0125-valid-palindrome/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/ROHAN3183/leetcode_string/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/ROHAN3183/leetcode_string/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -375,6 +378,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
 | [0100-same-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
@@ -597,6 +601,7 @@
 | [0046-permutations](https://github.com/ROHAN3183/leetcode_string/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/ROHAN3183/leetcode_string/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0090-subsets-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/ROHAN3183/leetcode_string/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ROHAN3183/leetcode_string/tree/main/0216-combination-sum-iii/) | Medium |

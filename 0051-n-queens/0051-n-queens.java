@@ -1,54 +1,63 @@
 class Solution {
     List<List<String>> result;
+
     public List<List<String>> solveNQueens(int n) {
-        List<List<String>> board = new ArrayList<>();
-        for (int i = 0; i < n; i++) {
-            List<String> rowList = new ArrayList<>();
-            for (int j = 0; j < n; j++) {
-                rowList.add(".");
-            }
-            board.add(rowList);
-        }
         result = new ArrayList<>();
-        dfs(board, 0, n, n);
+        char[][] board = new char[n][n];
+        for (int i = 0; i < board.length; i++) {
+            for (int j = 0; j < board[0].length; j++) {
+                board[i][j] = '.';
+            }
+        }
+        dfs(board, 0, n);
         return result;
     }
-    void dfs(List<List<String>> board, int row, int n, int size) {
-        if (row == size) {
-            List<String> temp = new ArrayList<>();
-            for (List<String> r : board) {
-                temp.add(String.join("", r));
+
+    void dfs(char[][] board, int row, int n) {
+        if (n == 0) {
+            List<String> list = new ArrayList<>();
+            for (int i = 0; i < board.length; i++) {
+                StringBuilder str = new StringBuilder();
+                for (int j = 0; j < board[0].length; j++) {
+                    str.append(board[i][j]);
+                }
+                list.add(str.toString());
             }
-            result.add(temp);
+            result.add(new ArrayList<>(list));
             return;
         }
-        for (int col = 0; col < size; col++) {
-            if (isValid(board, row, col)) {
-                board.get(row).set(col, "Q");
-                dfs(board, row + 1, n - 1, size);
-                board.get(row).set(col, ".");
+        for (int i = 0; i < board[0].length; i++) {
+            if (isvalid(board, row, i)) {
+                board[row][i] = 'Q';
+                dfs(board, row + 1, n - 1);
+                board[row][i] = '.';
             }
         }
         return;
     }
-    boolean isValid(List<List<String>> board, int row, int col) {
-        for (int i = 0; i < board.get(0).size(); i++) {
-            if (board.get(row).get(i).equals("Q")) {
+
+    boolean isvalid(char[][] board, int row, int col) {
+        //row
+        for (int i = 0; i < board[0].length; i++) {
+            if (board[row][i] == 'Q') {
                 return false;
             }
         }
-        for (int i = 0; i < board.get(0).size(); i++) {
-            if (board.get(i).get(col).equals("Q")) {
+        //col
+        for (int i = 0; i < board.length; i++) {
+            if (board[i][col] == 'Q') {
                 return false;
             }
         }
-        for (int i = row - 1, j = col - 1; i >= 0 && j >= 0; i--, j--) {
-            if (board.get(i).get(j).equals("Q")) {
+        //left diagonal
+        for (int i = row, j = col; i >= 0 && j >= 0; i--, j--) {
+            if (board[i][j] == 'Q') {
                 return false;
             }
         }
-        for (int i = row - 1, j = col + 1; i >= 0 && j < board.get(0).size(); i--, j++) {
-            if (board.get(i).get(j).equals("Q")) {
+        //right diagonal
+        for (int i = row, j = col; i >= 0 && j < board[0].length; i--, j++) {
+            if (board[i][j] == 'Q') {
                 return false;
             }
         }

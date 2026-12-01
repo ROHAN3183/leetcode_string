@@ -1,32 +1,25 @@
 class Solution {
+    Integer[][] dp;
+
     public int uniquePaths(int m, int n) {
-        int[][] dp = new int[m][n];
-        
-        // Initialize dp array with -1
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                dp[i][j] = -1;
-            }
-        }
-        
-        return countPaths(m - 1, n - 1, dp);
+        dp = new Integer[m + 1][n + 1];
+        return dfs(m, n, 0, 0);
     }
-    
-    private int countPaths(int i, int j, int[][] dp) {
-        // Base case: if we're at the starting cell
-        if (i == 0 && j == 0) return 1;
 
-        // If out of bounds
-        if (i < 0 || j < 0) return 0;
+    int dfs(int m, int n, int i, int j) {
 
-        // If already computed
-        if (dp[i][j] != -1) return dp[i][j];
+        if (i >= m || j >= n) {
+            return 0;
+        }
+        if (i == m - 1 && j == n - 1) {
+            return 1;
+        }
+        if (dp[i][j] != null) {
+            return dp[i][j];
+        }
+        int right = dfs(m, n, i, j + 1);
+        int down = dfs(m, n, i + 1, j);
 
-        // Compute from top and left
-        int up = countPaths(i - 1, j, dp);
-        int left = countPaths(i, j - 1, dp);
-
-        dp[i][j] = up + left;
-        return dp[i][j];
+        return dp[i][j] = right + down;
     }
 }

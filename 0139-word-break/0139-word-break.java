@@ -1,33 +1,33 @@
 class Solution {
     HashMap<String, Integer> map;
-    Boolean [] dp;
+    Boolean[] dp;
+
     public boolean wordBreak(String s, List<String> wordDict) {
+        dp = new Boolean[s.length()];
         map = new HashMap<>();
-        dp = new Boolean [s.length()];
-        for (String str : wordDict) {
-            map.put(str, 1);
+        for (int i = 0; i < wordDict.size(); i++) {
+            map.put(wordDict.get(i), i);
         }
-        return dfs(s, 0, 0);
+        return dfs(s, 0);
     }
 
-    boolean dfs(String s, int prev, int i) {
-        if (i == s.length() - 1) {
-            if (map.containsKey(s.substring(prev, i + 1))) {
-                return dp[prev] = true;
+    boolean dfs(String s, int idx) {
+        if (idx >= s.length()) {
+            return true;
+        }
+
+        if (dp[idx] != null) {
+            return dp[idx];
+        }
+
+        for (int i = idx; i < s.length(); i++) {
+            String str = s.substring(idx, i + 1);
+            if (map.containsKey(str)) {
+                if (dfs(s, i + 1)) {
+                    return dp[idx] = true;
+                }
             }
-            return dp[prev] = false;
         }
-        if (dp[prev] != null) {
-            return dp[prev];
-        }
-        boolean take = false;
-        boolean nottake = false;
-        if (map.containsKey(s.substring(prev, i + 1))) {
-            take = dfs(s, i + 1, i + 1);
-            nottake = dfs(s, prev, i + 1);
-        } else {
-            nottake = dfs(s, prev, i + 1);
-        }
-        return dp[prev] = take || nottake;
+        return dp[idx] = false;
     }
 }

@@ -130,6 +130,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/ROHAN3183/leetcode_string/tree/main/0002-add-two-numbers/) | Medium |
 | [0048-rotate-image](https://github.com/ROHAN3183/leetcode_string/tree/main/0048-rotate-image/) | Medium |
+| [0062-unique-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/ROHAN3183/leetcode_string/tree/main/0070-climbing-stairs/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/ROHAN3183/leetcode_string/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ROHAN3183/leetcode_string/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -304,6 +305,7 @@
 | [0045-jump-game-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/ROHAN3183/leetcode_string/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/ROHAN3183/leetcode_string/tree/main/0055-jump-game/) | Medium |
+| [0062-unique-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/ROHAN3183/leetcode_string/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/ROHAN3183/leetcode_string/tree/main/0072-edit-distance/) | Medium |
 | [0118-pascals-triangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0118-pascals-triangle/) | Easy |
@@ -663,4 +665,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/ROHAN3183/leetcode_string/tree/main/0300-longest-increasing-subsequence/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0062-unique-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0062-unique-paths/) | Medium |
 <!---LeetCode Topics End-->

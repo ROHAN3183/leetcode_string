@@ -187,6 +187,7 @@
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ROHAN3183/leetcode_string/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0022-generate-parentheses](https://github.com/ROHAN3183/leetcode_string/tree/main/0022-generate-parentheses/) | Medium |
+| [0072-edit-distance](https://github.com/ROHAN3183/leetcode_string/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/ROHAN3183/leetcode_string/tree/main/0076-minimum-window-substring/) | Hard |
 | [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/ROHAN3183/leetcode_string/tree/main/0093-restore-ip-addresses/) | Medium |
@@ -304,6 +305,7 @@
 | [0053-maximum-subarray](https://github.com/ROHAN3183/leetcode_string/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/ROHAN3183/leetcode_string/tree/main/0055-jump-game/) | Medium |
 | [0070-climbing-stairs](https://github.com/ROHAN3183/leetcode_string/tree/main/0070-climbing-stairs/) | Easy |
+| [0072-edit-distance](https://github.com/ROHAN3183/leetcode_string/tree/main/0072-edit-distance/) | Medium |
 | [0118-pascals-triangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0118-pascals-triangle/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/ROHAN3183/leetcode_string/tree/main/0131-palindrome-partitioning/) | Medium |

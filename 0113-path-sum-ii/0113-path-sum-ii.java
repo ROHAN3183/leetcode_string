@@ -6,7 +6,6 @@ class Solution {
         List<Integer> list = new ArrayList<>();
         dfs(root, targetSum, list);
         return result;
-
     }
 
     void dfs(TreeNode root, int targetSum, List<Integer> list) {
@@ -19,14 +18,14 @@ class Solution {
                 list.add(root.val);
                 result.add(new ArrayList<>(list));
                 list.remove(list.size() - 1);
+                return;
             }
             return;
         }
 
         list.add(root.val);
         dfs(root.left, targetSum - root.val, list);
-        list.remove(list.size() - 1);
-        list.add(root.val);
+
         dfs(root.right, targetSum - root.val, list);
         list.remove(list.size() - 1);
 

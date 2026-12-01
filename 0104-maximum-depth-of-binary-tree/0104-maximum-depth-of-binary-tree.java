@@ -3,15 +3,9 @@ class Solution {
         if (root == null) {
             return 0;
         }
-        return dfs(root);
-    }
+        int left = maxDepth(root.left);
+        int right = maxDepth(root.right);
 
-    int dfs(TreeNode root) {
-        if (root == null) {
-            return 0;
-        }
-        int left = 1 + dfs(root.left);
-        int right = 1 + dfs(root.right);
-        return Math.max(left,right);
+        return 1 + Math.max(left, right);
     }
 }

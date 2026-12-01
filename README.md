@@ -45,6 +45,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ROHAN3183/leetcode_string/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0455-assign-cookies](https://github.com/ROHAN3183/leetcode_string/tree/main/0455-assign-cookies/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0494-target-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0494-target-sum/) | Medium |
 | [0496-next-greater-element-i](https://github.com/ROHAN3183/leetcode_string/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0522-longest-uncommon-subsequence-ii/) | Medium |
@@ -309,6 +310,7 @@
 | [0322-coin-change](https://github.com/ROHAN3183/leetcode_string/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0435-non-overlapping-intervals/) | Medium |
+| [0494-target-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0494-target-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0509-fibonacci-number/) | Easy |
 | [0542-01-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/0542-01-matrix/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/ROHAN3183/leetcode_string/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -622,6 +624,7 @@
 | [0131-palindrome-partitioning](https://github.com/ROHAN3183/leetcode_string/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ROHAN3183/leetcode_string/tree/main/0216-combination-sum-iii/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/ROHAN3183/leetcode_string/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0494-target-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0494-target-sum/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -633,10 +636,12 @@
 | ------- | ------- |
 | [0322-coin-change](https://github.com/ROHAN3183/leetcode_string/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0494-target-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0494-target-sum/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0494-target-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0494-target-sum/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |

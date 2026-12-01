@@ -1,17 +1,20 @@
 class Solution {
     public boolean hasPathSum(TreeNode root, int targetSum) {
-        return traverse(root,targetSum,0);
-        
-    }
-    boolean traverse(TreeNode root,int targetSum,int sum){
-        if(root==null){
+        if (root == null) {
             return false;
         }
-        sum=sum+root.val;
         if (root.left == null && root.right == null) {
-            return sum == targetSum;
+            if (targetSum - root.val == 0) {
+                return true;
+            }
+            return false;
         }
-        return traverse(root.left,targetSum,sum)||traverse(root.right,targetSum,sum);
-    
+        if (hasPathSum(root.left, targetSum - root.val)) {
+            return true;
+        }
+        if (hasPathSum(root.right, targetSum - root.val)) {
+            return true;
+        }
+        return false;
     }
 }

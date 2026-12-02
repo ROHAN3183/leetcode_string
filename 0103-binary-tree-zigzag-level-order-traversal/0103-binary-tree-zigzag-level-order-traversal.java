@@ -1,17 +1,18 @@
 class Solution {
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
-        if (root == null) {
-            return new ArrayList<>();
-        }
         return bfs(root);
     }
 
     List<List<Integer>> bfs(TreeNode root) {
-        Queue<TreeNode> queue = new LinkedList<>();
         List<List<Integer>> result = new ArrayList<>();
-        boolean reverseNeeded = false;
+        if (root == null) {
+            return new ArrayList<>();
+        }
+        Queue<TreeNode> queue = new LinkedList<>();
         queue.add(root);
+        int level = 1;
         while (!queue.isEmpty()) {
+
             int size = queue.size();
             List<Integer> list = new ArrayList<>();
             for (int i = 0; i < size; i++) {
@@ -24,11 +25,11 @@ class Solution {
                     queue.add(node.right);
                 }
             }
-            if (reverseNeeded) {
+            if (level % 2 == 0) {
                 Collections.reverse(list);
             }
-            reverseNeeded = !reverseNeeded;
-            result.add(list);
+            result.add(new ArrayList<>(list));
+            level++;
         }
         return result;
     }

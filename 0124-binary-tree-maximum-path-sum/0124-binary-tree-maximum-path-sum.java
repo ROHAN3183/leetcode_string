@@ -1,29 +1,25 @@
 class Solution {
+    int max = Integer.MIN_VALUE;
+
     public int maxPathSum(TreeNode root) {
-        int[] result = dfs(root);
-        return result[1];
+        dfs(root);
+        return max;
     }
 
-    int[] dfs(TreeNode root) {
+    int dfs(TreeNode root) {
         if (root == null) {
-            return new int[] { 0, Integer.MIN_VALUE };
+            return 0;
         }
 
-        int[] left = dfs(root.left);
-        int[] right = dfs(root.right);
+        int left = Math.max(0, dfs(root.left));
+        int right = Math.max(0, dfs(root.right));
 
-        int leftGain = Math.max(0, left[0]);
-        int rightGain = Math.max(0, right[0]);
+        int max1 = root.val + left + right;
+        int max2 = root.val + left;
+        int max3 = root.val + right;
 
-        int maxDown = root.val + Math.max(leftGain, rightGain);
+        max = Math.max(max, Math.max(max1, Math.max(max2, max3)));
 
-        int throughRoot = root.val + leftGain + rightGain;
-
-        int maxPath = Math.max(
-            throughRoot,
-            Math.max(left[1], right[1])
-        );
-
-        return new int[] { maxDown, maxPath };
+        return Math.max(max2, max3);
     }
 }

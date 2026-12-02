@@ -3,16 +3,25 @@ class Solution {
         return dfs(p, q);
     }
 
-    boolean dfs(TreeNode root1, TreeNode root2) {
-        if (root1 == null && root2 == null) {
+    boolean dfs(TreeNode p, TreeNode q) {
+        if (p == null && q == null) {
             return true;
         }
-        if (root1 == null || root2 == null) {
+        if(p==null||q==null){
             return false;
         }
-        if (root1.val != root2.val) {
+        if(p.val!=q.val){
             return false;
         }
-        return dfs(root1.left, root2.left) && dfs(root1.right, root2.right);
+
+
+        if (!dfs(p.left, q.left)) {
+            return false;
+        }
+        if (!dfs(p.right, q.right)) {
+            return false;
+        }
+
+        return true;
     }
 }

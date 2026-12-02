@@ -1,18 +1,25 @@
+
 class Solution {
     public List<Integer> rightSideView(TreeNode root) {
+        return bfs(root);
+    }
+
+    List<Integer> bfs(TreeNode root) {
         List<Integer> result = new ArrayList<>();
-        Queue<TreeNode> queue = new LinkedList<>();
         if (root == null) {
             return new ArrayList<>();
         }
-
+        Queue<TreeNode> queue = new LinkedList<>();
         queue.add(root);
         while (!queue.isEmpty()) {
+
             int size = queue.size();
-            int rightVal = 0;
+            List<Integer> list = new ArrayList<>();
             for (int i = 0; i < size; i++) {
                 TreeNode node = queue.poll();
-                rightVal = node.val;
+                if (i == size - 1) {
+                    result.add(node.val);
+                }
                 if (node.left != null) {
                     queue.add(node.left);
                 }
@@ -20,9 +27,7 @@ class Solution {
                     queue.add(node.right);
                 }
             }
-            result.add(rightVal);
         }
         return result;
     }
-
 }

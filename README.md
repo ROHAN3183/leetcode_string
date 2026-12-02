@@ -26,6 +26,7 @@
 | [0088-merge-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0090-subsets-ii/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0118-pascals-triangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0118-pascals-triangle/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/ROHAN3183/leetcode_string/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/ROHAN3183/leetcode_string/tree/main/0130-surrounded-regions/) | Medium |
@@ -156,6 +157,7 @@
 | [0073-set-matrix-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0076-minimum-window-substring](https://github.com/ROHAN3183/leetcode_string/tree/main/0076-minimum-window-substring/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/ROHAN3183/leetcode_string/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0139-word-break](https://github.com/ROHAN3183/leetcode_string/tree/main/0139-word-break/) | Medium |
 | [0142-linked-list-cycle-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0142-linked-list-cycle-ii/) | Medium |
@@ -288,6 +290,7 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/ROHAN3183/leetcode_string/tree/main/0053-maximum-subarray/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0148-sort-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/ROHAN3183/leetcode_string/tree/main/0169-majority-element/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ROHAN3183/leetcode_string/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
@@ -581,6 +584,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0110-balanced-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0112-path-sum/) | Easy |
 | [0113-path-sum-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0113-path-sum-ii/) | Medium |
@@ -600,6 +604,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0110-balanced-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0112-path-sum/) | Easy |
 | [0113-path-sum-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0113-path-sum-ii/) | Medium |

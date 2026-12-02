@@ -14,9 +14,6 @@ class Solution {
         if (p.val != q.val) {
             return false;
         }
-        if (p.val != q.val) {
-            return false;
-        }
         if (!dfs(p.left, q.right)) {
             return false;
         }

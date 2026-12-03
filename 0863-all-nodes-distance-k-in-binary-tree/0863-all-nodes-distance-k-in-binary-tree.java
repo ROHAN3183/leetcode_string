@@ -2,59 +2,68 @@ class Solution {
     HashMap<Integer, List<Integer>> map;
 
     public List<Integer> distanceK(TreeNode root, TreeNode target, int k) {
-        if (root == null) {
-            return new ArrayList<>();
-        }
         map = new HashMap<>();
-        dfs(root, -1);
-        return bfs(target.val,k);
+        dfs(root, null);
+        return bfs(target, k);
+
     }
 
-    void dfs(TreeNode root, int parent) {
+    void dfs(TreeNode root, TreeNode prev) {
         if (root == null) {
             return;
         }
         List<Integer> list = new ArrayList<>();
-        if (parent != -1) {
-            list.add(parent);
+        map.put(root.val, list);
+        if (prev != null) {
+            list.add(prev.val);
+            map.put(root.val, list);
         }
         if (root.left != null) {
             list.add(root.left.val);
+            map.put(root.val, list);
         }
         if (root.right != null) {
             list.add(root.right.val);
+            map.put(root.val, list);
         }
-        map.put(root.val, list);
-        dfs(root.left, root.val);
-        dfs(root.right, root.val);
+        dfs(root.left, root);
+        dfs(root.right, root);
         return;
     }
 
-    List<Integer> bfs(int source, int k) {
-        HashMap<Integer, Boolean> visited = new HashMap<>();
+    List<Integer> bfs(TreeNode target, int k) {
         Queue<Integer> queue = new LinkedList<>();
+        Set<Integer> set = new HashSet<>();
+        queue.add(target.val);
+        set.add(target.val);
         List<Integer> result = new ArrayList<>();
-        queue.add(source);
-        visited.put(source, true);
+        int level = 0;
+        while (!queue.isEmpty()) {
 
-        for (int level = 0; level < k; level++) {
             int size = queue.size();
 
             for (int i = 0; i < size; i++) {
-                int value = queue.poll();
-                List<Integer> list = map.get(value);
 
-                for (int j = 0; j < list.size(); j++) {
-                    if (!visited.containsKey(list.get(j))) {
-                        queue.add(list.get(j));
-                        visited.put(list.get(j), true);
+                int val = queue.poll();
+
+                List<Integer> list = map.get(val);
+
+                if (level == k) {
+                    result.add(val);
+
+                }
+
+                for (int v : list) {
+                    if (!set.contains(v)) {
+                        set.add(v);
+                        queue.add(v);
                     }
                 }
+
             }
-        }
-        while (!queue.isEmpty()) {
-            result.add(queue.poll());
+            level++;
         }
         return result;
+
     }
 }

@@ -440,6 +440,7 @@
 | [0802-find-eventual-safe-states](https://github.com/ROHAN3183/leetcode_string/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [0993-cousins-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1020-number-of-enclaves](https://github.com/ROHAN3183/leetcode_string/tree/main/1020-number-of-enclaves/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ROHAN3183/leetcode_string/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -518,6 +519,7 @@
 | [0802-find-eventual-safe-states](https://github.com/ROHAN3183/leetcode_string/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [0993-cousins-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [0994-rotting-oranges](https://github.com/ROHAN3183/leetcode_string/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/ROHAN3183/leetcode_string/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -616,6 +618,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [0993-cousins-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2096-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/ROHAN3183/leetcode_string/tree/main/2096-step-by-step-directions-from-a-binary-tree-node-to-another/) | Medium |
 ## Binary Tree
@@ -643,6 +646,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [0993-cousins-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2096-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/ROHAN3183/leetcode_string/tree/main/2096-step-by-step-directions-from-a-binary-tree-node-to-another/) | Medium |
 ## DP on Trees

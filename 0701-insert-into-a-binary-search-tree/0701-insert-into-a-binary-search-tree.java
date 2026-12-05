@@ -1,26 +1,12 @@
 class Solution {
     public TreeNode insertIntoBST(TreeNode root, int val) {
-        TreeNode node = dfs(root, null, val);
-        if (node == null) {
+        if (root == null) {
             return new TreeNode(val);
         }
-        if (node.val < val) {
-            node.right = new TreeNode(val);
-        } else if (node.val > val) {
-            node.left = new TreeNode(val);
-        }
-        return root;
-    }
-
-    TreeNode dfs(TreeNode root, TreeNode prev, int key) {
-        if (root == null) {
-            return prev;
-        }
-        if (root.val > key) {
-            return dfs(root.left, root, key);
-        }
-        if (root.val < key) {
-            return dfs(root.right, root, key);
+        if (root.val > val) {
+            root.left = insertIntoBST(root.left, val);
+        } else if (root.val < val) {
+            root.right = insertIntoBST(root.right, val);
         }
         return root;
     }

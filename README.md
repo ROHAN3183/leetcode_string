@@ -619,6 +619,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0701-insert-into-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0993-cousins-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -648,6 +649,7 @@
 | [0450-delete-node-in-a-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0701-insert-into-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0993-cousins-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -673,6 +675,7 @@
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0450-delete-node-in-a-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0450-delete-node-in-a-bst/) | Medium |
+| [0701-insert-into-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |

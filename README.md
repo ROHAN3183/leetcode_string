@@ -412,6 +412,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
+| [0099-recover-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
@@ -599,6 +600,7 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0099-recover-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
@@ -630,6 +632,7 @@
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0099-recover-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
@@ -678,6 +681,7 @@
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0099-recover-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0450-delete-node-in-a-bst/) | Medium |

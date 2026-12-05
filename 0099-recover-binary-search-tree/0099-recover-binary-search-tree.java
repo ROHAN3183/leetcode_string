@@ -1,36 +1,29 @@
 class Solution {
-    int idx = 0;
+    TreeNode prev = null;
+    TreeNode first = null;
+    TreeNode second = null;
 
     public void recoverTree(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        inorderStoring(root, list);
-        Collections.sort(list);
-        recover(root, list);
+        dfs(root);
+        int temp = first.val;
+        first.val = second.val;
+        second.val = temp;
         return;
     }
 
-    void inorderStoring(TreeNode root, List<Integer> list) {
+    void dfs(TreeNode root) {
         if (root == null) {
             return;
         }
-        inorderStoring(root.left, list);
-        list.add(root.val);
-        inorderStoring(root.right, list);
-        return;
-    }
-
-    void recover(TreeNode root, List<Integer> list) {
-        if (root == null) {
-            return;
+        dfs(root.left);
+        if (prev != null && prev.val > root.val) {
+            if (first == null) {
+                first = prev;
+            }
+            second = root;
         }
-
-        recover(root.left, list);
-
-        root.val = list.get(idx++);
-
-        recover(root.right, list);
-
+        prev = root;
+        dfs(root.right);
         return;
-
     }
 }

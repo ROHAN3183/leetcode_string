@@ -1,32 +1,33 @@
 class Solution {
     public boolean validPath(int n, int[][] edges, int source, int destination) {
+        List<List<Integer>> adj = new ArrayList<>();
         boolean[] visited = new boolean[n];
-        ArrayList<ArrayList<Integer>> Adj = new ArrayList<>();
-
         for (int i = 0; i < n; i++) {
-            Adj.add(new ArrayList<>());
+            adj.add(new ArrayList<>());
         }
-        for (int[] edge : edges) {
-
-            int u = edge[0];
-            int v = edge[1];
-
-            Adj.get(u).add(v);
-            Adj.get(v).add(u);
-
+        for (int[] node : edges) {
+            int u = node[0];
+            int v = node[1];
+            adj.get(u).add(v);
+            adj.get(v).add(u);
         }
-        if (!visited[source]) {
-            dfs(Adj, source, visited);
+        dfs(adj, source, visited);
+        if (!visited[destination]) {
+            return false;
         }
-        return visited[destination];
+        return true;
     }
 
-    void dfs(ArrayList<ArrayList<Integer>> Adj, int node, boolean[] visited) {
+    void dfs(List<List<Integer>> adj, int node, boolean[] visited) {
+        if (visited[node]) {
+            return;
+        }
         visited[node] = true;
-        for (int neighour : Adj.get(node)) {
-            if (!visited[neighour]) {
-                dfs(Adj, neighour, visited);
+        for (int neighbour : adj.get(node)) {
+            if (!visited[neighbour]) {
+                dfs(adj, neighbour, visited);
             }
         }
+        return;
     }
 }

@@ -1,8 +1,10 @@
 class Solution {
+    Stack<Integer> stack;
+
     public int[] findOrder(int numCourses, int[][] prerequisites) {
 
         List<List<Integer>> adj = new ArrayList<>();
-        Stack<Integer> stack = new Stack();
+        stack = new Stack<>();
         boolean[] visited = new boolean[numCourses];
         boolean[] recPath = new boolean[numCourses];
 
@@ -10,35 +12,35 @@ class Solution {
             adj.add(new ArrayList<>());
         }
 
-        for (int i = 0; i < prerequisites.length; i++) {
-            int u = prerequisites[i][0];
-            int v = prerequisites[i][1];
+        for (int[] course : prerequisites) {
+            int u = course[0];
+            int v = course[1];
             adj.get(v).add(u);
         }
 
         for (int i = 0; i < numCourses; i++) {
             if (!visited[i]) {
-                if (dfs(i, adj, visited, stack, recPath)) {
-                    return new int[0];
+                if (isCycle(adj, i, recPath, visited)) {
+                    return new int[] {};
                 }
             }
         }
 
-        int[] result = new int[stack.size()];
-
-        int i = 0;
+        int[] ans = new int[stack.size()];
+        int idx = 0;
         while (!stack.isEmpty()) {
-            result[i++] = stack.pop();
+            ans[idx++] = stack.pop();
         }
-        return result;
+
+        return ans;
     }
 
-    boolean dfs(int source, List<List<Integer>> adj, boolean[] visited, Stack<Integer> stack, boolean[] recPath) {
-        visited[source] = true;
+    boolean isCycle(List<List<Integer>> adj, int source, boolean[] recPath, boolean[] visited) {
         recPath[source] = true;
-        for (Integer neighbour : adj.get(source)) {
+        visited[source] = true;
+        for (int neighbour : adj.get(source)) {
             if (!visited[neighbour]) {
-                if (dfs(neighbour, adj, visited, stack, recPath)) {
+                if (isCycle(adj, neighbour, recPath, visited)) {
                     return true;
                 }
             } else if (recPath[neighbour]) {

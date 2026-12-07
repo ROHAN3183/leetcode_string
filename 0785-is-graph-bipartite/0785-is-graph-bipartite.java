@@ -1,31 +1,39 @@
 class Solution {
     public boolean isBipartite(int[][] graph) {
-        List<List<Integer>> adj = new ArrayList<>();
+
         int[] color = new int[graph.length];
         Arrays.fill(color, -1);
+
         for (int i = 0; i < graph.length; i++) {
+
             if (color[i] == -1) {
-                if (!dfs(graph, color, i, 0)) {
+                color[i] = 0;
+                if (!isValid(graph, i, color)) {
                     return false;
                 }
-
             }
+
         }
         return true;
     }
 
-    boolean dfs(int[][] graph, int[] color, int source, int currColor) {
-        color[source] = currColor;
+    boolean isValid(int[][] graph, int source, int[] color) {
+
         for (int neighbour : graph[source]) {
+
             if (color[neighbour] == -1) {
-                if (!dfs(graph, color, neighbour, 1 - currColor)) {
+
+                color[neighbour] = 1 - color[source];
+
+                if (!isValid(graph, neighbour, color)) {
                     return false;
                 }
-            } else if (color[neighbour] == color[source]) {
+
+            } else if (color[source] == color[neighbour]) {
                 return false;
             }
+
         }
         return true;
     }
-
 }

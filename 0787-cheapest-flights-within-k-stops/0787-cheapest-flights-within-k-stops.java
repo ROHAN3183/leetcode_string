@@ -1,52 +1,51 @@
-
 class Solution {
     public int findCheapestPrice(int n, int[][] flights, int src, int dst, int k) {
-        List<List<int[]>> adj = new ArrayList<>();
 
+        List<List<int[]>> adj = new ArrayList<>();
         for (int i = 0; i < n; i++) {
             adj.add(new ArrayList<>());
         }
-
         for (int i = 0; i < flights.length; i++) {
-            adj.get(flights[i][0]).add(
-                new int[]{flights[i][1], flights[i][2]}
-            );
+
+            int u = flights[i][0];
+            int v = flights[i][1];
+            int w = flights[i][2];
+
+            adj.get(u).add(new int[] { v, w });
+
         }
 
-        return bfs(adj, src, dst, k + 1);
-    }
-
-    int bfs(List<List<int[]>> adj, int src, int dst, int k) {
         Queue<int[]> queue = new LinkedList<>();
-        int[] distance = new int[adj.size()];
+        int[] cost = new int[n];
+        Arrays.fill(cost, Integer.MAX_VALUE);
+        cost[src] = 0;
 
-        Arrays.fill(distance, Integer.MAX_VALUE);
-        distance[src] = 0;
-
-        queue.add(new int[]{src, 0, 0});
+        queue.add(new int[] { src, 0, 0 });
+        int min = Integer.MAX_VALUE;
 
         while (!queue.isEmpty()) {
             int[] node = queue.poll();
 
-            int u = node[0];
-            int cost = node[1];
-            int d = node[2];
+            int source = node[0];
+            int totalcost = node[1];
+            int stop = node[2];
 
-            for (int[] neighbour : adj.get(u)) {
+            if (source == dst && stop <= k + 1) {
+                min = Math.min(min, totalcost);
+            }
+
+            for (int[] neighbour : adj.get(source)) {
                 int v = neighbour[0];
                 int w = neighbour[1];
-
-                if (cost + w < distance[v] && d + 1 <= k) {
-                    distance[v] = cost + w;
-                    queue.add(new int[]{v, distance[v], d + 1});
+                if (stop <= k + 1 && cost[v] > totalcost + w) {
+                    cost[v] = totalcost + w;
+                    queue.add(new int[] { v, totalcost + w, stop + 1 });
                 }
             }
         }
-
-        if (distance[dst] == Integer.MAX_VALUE) {
+        if (min == Integer.MAX_VALUE) {
             return -1;
         }
-
-        return distance[dst];
+        return min;
     }
 }

@@ -2,35 +2,26 @@ class Solution {
     public List<Integer> eventualSafeNodes(int[][] graph) {
         boolean[] recPath = new boolean[graph.length];
         boolean[] visited = new boolean[graph.length];
-        List<Integer> ans = new ArrayList<>();
-        List<List<Integer>> adj = new ArrayList<>();
+        List<Integer> result = new ArrayList<>();
         for (int i = 0; i < graph.length; i++) {
-            adj.add(new ArrayList<>());
-        }
-        for (int i = 0; i < graph.length; i++) {
-            for (int neighbour : graph[i]) {
-                adj.get(i).add(neighbour);
-            }
-        }
-        for (int i = 0; i < visited.length; i++) {
             if (!visited[i]) {
-                dfs(adj, visited, recPath, i);
+                dfs(graph, i, visited, recPath);
             }
         }
-        for (int i = 0; i < recPath.length; i++) {
+        for (int i = 0; i < graph.length; i++) {
             if (!recPath[i]) {
-                ans.add(i);
+                result.add(i);
             }
         }
-        return ans;
+        return result;
     }
 
-    boolean dfs(List<List<Integer>> adj, boolean[] visited, boolean[] recPath, int source) {
+    boolean dfs(int[][] graph, int source, boolean[] visited, boolean[] recPath) {
         visited[source] = true;
         recPath[source] = true;
-        for (int neighbour : adj.get(source)) {
+        for (int neighbour : graph[source]) {
             if (!visited[neighbour]) {
-                if (dfs(adj, visited, recPath, neighbour)) {
+                if (dfs(graph, neighbour, visited, recPath)) {
                     return true;
                 }
             } else if (recPath[neighbour]) {

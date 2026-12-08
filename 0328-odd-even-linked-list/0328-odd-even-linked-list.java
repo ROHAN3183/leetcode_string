@@ -1,21 +1,22 @@
+
 class Solution {
     public ListNode oddEvenList(ListNode head) {
         if (head == null || head.next == null) {
             return head;
         }
-        ListNode even = head;
-        ListNode odd = head.next;
-        ListNode temp = odd;
-        while (odd != null && odd.next != null) {
-            even.next = odd.next;
-            even = even.next;
+        ListNode odd = head;
+        ListNode even = head.next;
+        ListNode evenHead = even;
+        while (even != null && even.next != null) {
+
             odd.next = even.next;
             odd = odd.next;
+            even.next = odd.next;
+            even = even.next;
+
         }
-        if (odd != null) {
-            odd.next = null;
-        }
-        even.next = temp;
+        odd.next = evenHead;
         return head;
+
     }
 }

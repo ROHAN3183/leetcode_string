@@ -1,53 +1,67 @@
-
 class Solution {
+
+    int[] parent;
+    int[] rank;
+
     public int makeConnected(int n, int[][] connections) {
+
         if (connections.length < n - 1) {
             return -1;
         }
 
-        int[] parent = new int[n];
-        int[] rank = new int[n];
+        parent = new int[n];
+        rank = new int[n];
 
         for (int i = 0; i < n; i++) {
             parent[i] = i;
             rank[i] = 0;
         }
 
-        int components = n;
+        int count = n;
 
         for (int[] edge : connections) {
+
             int u = edge[0];
             int v = edge[1];
 
-            int rootU = find(parent, u);
-            int rootV = find(parent, v);
+            int parentU = find(u);
+            int parentV = find(v);
 
-            if (rootU != rootV) {
-                union(parent, rank, rootU, rootV);
-                components--;
+            if (parentU != parentV) {
+                union(parentU, parentV);
+                count--;
             }
         }
 
-        return components - 1;
+        return count - 1;
     }
 
-    int find(int[] parent, int x) {
+    void union(int x, int y) {
+
+        int parentX = find(x);
+        int parentY = find(y);
+
+        if (rank[parentX] == rank[parentY]) {
+
+            parent[parentX] = parentY;
+            rank[parentY]++;
+
+        } else if (rank[parentX] < rank[parentY]) {
+
+            parent[parentX] = parentY;
+
+        } else {
+
+            parent[parentY] = parentX;
+        }
+    }
+
+    int find(int x) {
+
         if (parent[x] == x) {
             return x;
         }
 
-        parent[x] = find(parent, parent[x]);
-        return parent[x];
-    }
-
-    void union(int[] parent, int[] rank, int rootU, int rootV) {
-        if (rank[rootU] < rank[rootV]) {
-            parent[rootU] = rootV;
-        } else if (rank[rootU] > rank[rootV]) {
-            parent[rootV] = rootU;
-        } else {
-            parent[rootV] = rootU;
-            rank[rootU]++;
-        }
+        return parent[x] = find(parent[x]);
     }
 }

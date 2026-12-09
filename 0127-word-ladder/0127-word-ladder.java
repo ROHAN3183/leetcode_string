@@ -1,45 +1,50 @@
 class Solution {
+
     class Pair {
-        String word;
+        String start;
         int step;
 
-        Pair(String word, int step) {
-            this.word = word;
+        Pair(String start, int step) {
+            this.start = start;
             this.step = step;
         }
     }
 
     public int ladderLength(String beginWord, String endWord, List<String> wordList) {
+
         Queue<Pair> queue = new LinkedList<>();
-        boolean[] visited = new boolean[wordList.size()];
-        queue.offer(new Pair(beginWord, 1));
+        HashSet<String> set = new HashSet<>();
+        queue.add(new Pair(beginWord, 0));
+
+        for (int i = 0; i < wordList.size(); i++) {
+            set.add(wordList.get(i));
+        }
 
         while (!queue.isEmpty()) {
-            Pair curr = queue.poll();
-            String word = curr.word;
-            int step = curr.step;
 
-            if (word.equals(endWord)) {
-                return step;
+            Pair pair = queue.poll();
+            String start = pair.start;
+            int step = pair.step;
+
+            if (start.equals(endWord)) {
+                return step + 1;
             }
 
-            for (int i = 0; i < wordList.size(); i++) {
-                if (!visited[i] && isValid(word, wordList.get(i))) {
-                    visited[i] = true;
-                    queue.offer(new Pair(wordList.get(i), step + 1));
+            for (int i = 0; i < start.length(); i++) {
+                StringBuilder str = new StringBuilder(start);
+                for (int j = 0; j < 26; j++) {
+                    str.setCharAt(i, (char) ('a' + j));
+                    String s = str.toString();
+
+                    if (set.contains(s)) {
+                        queue.add(new Pair(s, step + 1));
+                        set.remove(s);
+                    }
                 }
+
             }
-        }
 
+        }
         return 0;
-    }
-
-    boolean isValid(String prev, String next) {
-        if (prev.length() != next.length()) return false;
-        int diff = 0;
-        for (int i = 0; i < prev.length(); i++) {
-            if (prev.charAt(i) != next.charAt(i)) diff++;
-        }
-        return diff == 1;
     }
 }

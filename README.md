@@ -176,6 +176,7 @@
 | [0884-uncommon-words-from-two-sentences](https://github.com/ROHAN3183/leetcode_string/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/ROHAN3183/leetcode_string/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ROHAN3183/leetcode_string/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0992-subarrays-with-k-different-integers](https://github.com/ROHAN3183/leetcode_string/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [0997-find-the-town-judge](https://github.com/ROHAN3183/leetcode_string/tree/main/0997-find-the-town-judge/) | Easy |
@@ -386,6 +387,7 @@
 | [0778-swim-in-rising-water](https://github.com/ROHAN3183/leetcode_string/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0785-is-graph-bipartite](https://github.com/ROHAN3183/leetcode_string/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0886-possible-bipartition](https://github.com/ROHAN3183/leetcode_string/tree/main/0886-possible-bipartition/) | Medium |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ROHAN3183/leetcode_string/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [1020-number-of-enclaves](https://github.com/ROHAN3183/leetcode_string/tree/main/1020-number-of-enclaves/) | Medium |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ROHAN3183/leetcode_string/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/ROHAN3183/leetcode_string/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -455,6 +457,7 @@
 | [0841-keys-and-rooms](https://github.com/ROHAN3183/leetcode_string/tree/main/0841-keys-and-rooms/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0886-possible-bipartition](https://github.com/ROHAN3183/leetcode_string/tree/main/0886-possible-bipartition/) | Medium |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ROHAN3183/leetcode_string/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0993-cousins-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1020-number-of-enclaves](https://github.com/ROHAN3183/leetcode_string/tree/main/1020-number-of-enclaves/) | Medium |
@@ -562,6 +565,7 @@
 | [0802-find-eventual-safe-states](https://github.com/ROHAN3183/leetcode_string/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/ROHAN3183/leetcode_string/tree/main/0841-keys-and-rooms/) | Medium |
 | [0886-possible-bipartition](https://github.com/ROHAN3183/leetcode_string/tree/main/0886-possible-bipartition/) | Medium |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ROHAN3183/leetcode_string/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [0997-find-the-town-judge](https://github.com/ROHAN3183/leetcode_string/tree/main/0997-find-the-town-judge/) | Easy |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ROHAN3183/leetcode_string/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ROHAN3183/leetcode_string/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
@@ -577,6 +581,7 @@
 | ------- | ------- |
 | [0785-is-graph-bipartite](https://github.com/ROHAN3183/leetcode_string/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0886-possible-bipartition](https://github.com/ROHAN3183/leetcode_string/tree/main/0886-possible-bipartition/) | Medium |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/ROHAN3183/leetcode_string/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |

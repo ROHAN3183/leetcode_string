@@ -1,30 +1,27 @@
 class Solution {
-    Integer[][] dp;
-    int total = 0;
+    HashMap<String, Integer> map;
 
     public int findTargetSumWays(int[] nums, int target) {
-
-        for (int x : nums) {
-            total += x;
-        }
-        dp = new Integer[nums.length + 1][2 * total + 1];
-        return dfs(nums, 0, target, 0);
+        map = new HashMap<>();
+        return dfs(nums, 0, target);
     }
 
-    int dfs(int[] nums, int idx, int target, int sum) {
-        if (idx == nums.length) {
-            if (sum == target) {
+    int dfs(int[] nums, int idx, int target) {
+        if (idx >= nums.length) {
+            if (target == 0) {
                 return 1;
             }
             return 0;
         }
-        if (dp[idx][total + sum] != null) {
-            return dp[idx][total + sum];
+        String key = idx + "," + target;
+        if (map.containsKey(key)) {
+            return map.get(key);
         }
-        int takepositive = dfs(nums, idx + 1, target, sum + nums[idx] * 1);
-        int takenegative = dfs(nums, idx + 1, target, sum + nums[idx] * -1);
+        int takePositive = dfs(nums, idx + 1, target - nums[idx] * 1);
+        int takeNegative = dfs(nums, idx + 1, target - nums[idx] * -1);
 
-        return dp[idx][total + sum] = takepositive + takenegative;
+        map.put(key, takePositive + takeNegative);
 
+        return takePositive + takeNegative;
     }
 }

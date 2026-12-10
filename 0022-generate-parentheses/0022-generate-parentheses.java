@@ -2,27 +2,33 @@ class Solution {
     List<String> result;
 
     public List<String> generateParenthesis(int n) {
-        result = new ArrayList<>();
         StringBuilder str = new StringBuilder();
-        dfs(n, str, n, n);
+        result = new ArrayList<>();
+        dfs(n, 0, 0, str);
         return result;
     }
 
-    void dfs(int n, StringBuilder str, int open, int close) {
-        if (str.length() == 2 * n) {
+    void dfs(int n, int open, int close, StringBuilder str) {
+        if (open < close) {
+            return;
+        }
+        if (open == n && close == n) {
             result.add(str.toString());
             return;
         }
-        if (open > 0) {
+
+        if (open < n) {
             str.append("(");
-            dfs(n, str, open - 1, close);
+            dfs(n, open + 1, close, str);
             str.deleteCharAt(str.length() - 1);
         }
-        if (open < close) {
+
+        if (open > close) {
             str.append(")");
-            dfs(n, str, open, close - 1);
+            dfs(n, open, close + 1, str);
             str.deleteCharAt(str.length() - 1);
         }
+
         return;
     }
 }

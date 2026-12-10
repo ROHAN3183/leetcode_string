@@ -2,29 +2,29 @@ class Solution {
     List<List<Integer>> result;
 
     public List<List<Integer>> combinationSum3(int k, int n) {
-        int[] arr = new int[] { 1, 2, 3, 4, 5, 6, 7, 8, 9 };
-        result = new ArrayList<>();
         List<Integer> list = new ArrayList<>();
-        dfs(arr, k, n, 0, list);
+        result = new ArrayList<>();
+        dfs(1, k, n, list);
         return result;
     }
 
-    void dfs(int[] arr, int k, int sum, int idx, List<Integer> list) {
-
-        if (sum == 0 && k == 0) {
+    void dfs(int idx, int k, int target, List<Integer> list) {
+        if (k == 0 && target == 0) {
             result.add(new ArrayList<>(list));
             return;
         }
-        if (idx >= arr.length || k <= 0 || sum <= 0) {
+        if (idx > 9) {
             return;
         }
 
-        if (sum - arr[idx] >= 0) {
-            list.add(arr[idx]);
-            dfs(arr, k - 1, sum - arr[idx], idx + 1, list);
-            list.remove(list.size() - 1);
+        for (int i = idx; i <= 9; i++) {
+
+            if (target >= i) {
+                list.add(i);
+                dfs(i + 1, k - 1, target - i, list);
+                list.remove(list.size() - 1);
+            }
         }
-        dfs(arr, k, sum, idx + 1, list);
         return;
     }
 }

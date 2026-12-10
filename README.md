@@ -248,6 +248,7 @@
 | [0031-next-permutation](https://github.com/ROHAN3183/leetcode_string/tree/main/0031-next-permutation/) | Medium |
 | [0042-trapping-rain-water](https://github.com/ROHAN3183/leetcode_string/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0061-rotate-list/) | Medium |
+| [0086-partition-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0086-partition-list/) | Medium |
 | [0088-merge-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/ROHAN3183/leetcode_string/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/ROHAN3183/leetcode_string/tree/main/0141-linked-list-cycle/) | Easy |
@@ -406,6 +407,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/ROHAN3183/leetcode_string/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0061-rotate-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0061-rotate-list/) | Medium |
+| [0086-partition-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0086-partition-list/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0141-linked-list-cycle](https://github.com/ROHAN3183/leetcode_string/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0142-linked-list-cycle-ii/) | Medium |

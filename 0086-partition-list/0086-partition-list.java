@@ -1,35 +1,28 @@
 class Solution {
     public ListNode partition(ListNode head, int x) {
+        
         if (head == null || head.next == null) {
             return head;
         }
-        ArrayList<Integer> less = new ArrayList<>();
-        ArrayList<Integer> more = new ArrayList<>();
-        ListNode temp = head;
 
+        ListNode dummyLess = new ListNode(-1);
+        ListNode dummyMore = new ListNode(-1);
+
+        ListNode Less = dummyLess;
+        ListNode more = dummyMore;
+        ListNode temp = head;
         while (temp != null) {
             if (temp.val < x) {
-                less.add(temp.val);
-            } else if (temp.val >= x) {
-                more.add(temp.val);
+                Less.next = temp;
+                Less = temp;
+            } else {
+                more.next = temp;
+                more = temp;
             }
             temp = temp.next;
         }
-
-        int i = 0;
-        int j = 0;
-
-        temp = head;
-
-        while (i < less.size()) {
-            temp.val = less.get(i++);
-            temp = temp.next;
-        }
-
-        while (j < more.size()) {
-            temp.val = more.get(j++);
-            temp = temp.next;
-        }
-        return head;
+        Less.next = dummyMore.next;
+        more.next = null;
+        return dummyLess.next;
     }
 }

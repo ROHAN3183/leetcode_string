@@ -1,42 +1,47 @@
+
 class Solution {
     public String minWindow(String s, String t) {
-        HashMap<Character, Integer> map = new HashMap<>();
-        int n = s.length();
 
-        for (int i = 0; i < t.length(); i++) {
-            map.put(t.charAt(i), map.getOrDefault(t.charAt(i), 0) + 1);
+        HashMap<Character, Integer> map = new HashMap<>();
+
+        for (int x = 0; x < t.length(); x++) {
+            char ch = t.charAt(x);
+            map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
 
         int i = 0;
         int j = 0;
-        int countRequired = t.length();
-        int minIndx = Integer.MAX_VALUE;
+        int count = t.length();
+
         int min = Integer.MAX_VALUE;
+        int start = 0;
 
-        while (j < n) {
-            char c = s.charAt(j);
+        while (j < s.length()) {
 
-            if (map.containsKey(c)) {
-                map.put(c, map.get(c) - 1);
+            char ch = s.charAt(j);
 
-                if (map.get(c) >= 0) {
-                    countRequired--;
+            if (map.containsKey(ch)) {
+                if (map.get(ch) > 0) {
+                    count--;
                 }
+
+                map.put(ch, map.get(ch) - 1);
             }
 
-            while (countRequired <= 0) {
-                char ch = s.charAt(i);
+            while (count == 0) {
 
-                if (min > j - i + 1) {
-                    min = Math.min(min, j - i + 1);
-                    minIndx = i;
+                if (j - i + 1 < min) {
+                    min = j - i + 1;
+                    start = i;
                 }
 
-                if (map.containsKey(ch)) {
-                    map.put(ch, map.get(ch) + 1);
+                char left = s.charAt(i);
 
-                    if (map.get(ch) > 0) {
-                        countRequired++;
+                if (map.containsKey(left)) {
+                    map.put(left, map.get(left) + 1);
+
+                    if (map.get(left) > 0) {
+                        count++;
                     }
                 }
 
@@ -46,10 +51,6 @@ class Solution {
             j++;
         }
 
-        if (min == Integer.MAX_VALUE) {
-            return "";
-        }
-
-        return s.substring(minIndx, minIndx + min);
+        return min == Integer.MAX_VALUE ? "" : s.substring(start, start + min);
     }
 }

@@ -9,21 +9,13 @@ class Solution {
     int j = 0;
     int count = 0;
     while (j < nums.length) {
-
       map.put(nums[j], map.getOrDefault(nums[j], 0) + 1);
-
       while (map.size() > k) {
-
-        if (map.containsKey(nums[i])) {
-
-          int freq = map.get(nums[i]);
-
-          if (freq == 1) {
-            map.remove(nums[i]);
-          } else {
-            map.put(nums[i], freq - 1);
-          }
-
+        int freq = map.get(nums[i]);
+        if (freq == 1) {
+          map.remove(nums[i]);
+        } else {
+          map.put(nums[i], freq - 1);
         }
         i++;
       }

@@ -8,8 +8,6 @@ class Solution {
       return false;
     }
 
-    map.clear();
-
     for (int i = 0; i < stones.length; i++) {
       map.put(stones[i], i);
     }

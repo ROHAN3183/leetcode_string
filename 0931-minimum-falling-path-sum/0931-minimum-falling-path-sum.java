@@ -1,43 +1,41 @@
 class Solution {
-  Integer[][] dp;
 
-  public int minFallingPathSum(int[][] matrix) {
-    dp = new Integer[matrix.length + 1][matrix.length + 1];
-    int result = Integer.MAX_VALUE;
-    for (int i = 0; i < matrix[0].length; i++) {
-      result = Math.min(result, dfs(matrix, 0, i));
-    }
-    return result;
-  }
+    Integer[][] dp;
 
-  int dfs(int[][] grid, int row, int col) {
-    if (row == grid.length) {
-      return 0;
-    }
-    if (col >= grid[0].length || col < 0) {
-      return Integer.MAX_VALUE;
+    public int minFallingPathSum(int[][] matrix) {
+
+        int n = matrix.length;
+        dp = new Integer[n][n];
+
+        int result = Integer.MAX_VALUE;
+
+        for (int col = 0; col < n; col++) {
+            result = Math.min(result, dfs(matrix, 0, col));
+        }
+
+        return result;
     }
 
-    if (dp[row][col] != null) {
-      return dp[row][col];
-    }
-    int takeRightDiagonal = Integer.MAX_VALUE;
-    int takeLeftDiagoanl = Integer.MAX_VALUE;
-    int takeBottom = Integer.MAX_VALUE;
+    int dfs(int[][] grid, int row, int col) {
 
-    int ans1 = dfs(grid, row + 1, col - 1);
-    int ans2 = dfs(grid, row + 1, col + 1);
-    int ans3 = dfs(grid, row + 1, col);
-    if (ans1 != Integer.MAX_VALUE) {
-      takeRightDiagonal = Math.min(ans1 + grid[row][col], takeRightDiagonal);
-    }
-    if (ans2 != Integer.MAX_VALUE) {
-      takeLeftDiagoanl = Math.min(ans2 + grid[row][col], takeLeftDiagoanl);
-    }
-    if (ans3 != Integer.MAX_VALUE) {
-      takeBottom = Math.min(ans3 + grid[row][col], takeBottom);
-    }
+        if (col < 0 || col >= grid.length) {
+            return Integer.MAX_VALUE;
+        }
 
-    return dp[row][col] = Math.min(takeRightDiagonal, Math.min(takeLeftDiagoanl, takeBottom));
-  }
+        if (row == grid.length - 1) {
+            return grid[row][col];
+        }
+
+        if (dp[row][col] != null) {
+            return dp[row][col];
+        }
+
+        int left = dfs(grid, row + 1, col - 1);
+        int down = dfs(grid, row + 1, col);
+        int right = dfs(grid, row + 1, col + 1);
+
+        int min = Math.min(left, Math.min(down, right));
+
+        return dp[row][col] = grid[row][col] + min;
+    }
 }

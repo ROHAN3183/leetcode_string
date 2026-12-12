@@ -1,39 +1,52 @@
-/*logic of the code:
-if the last jump +stones[current_position] do exit in the map then it is valid return true.
-Also use the memo to store the dead or the reapeated path.
-*/
-***********************************************OPTIMIZED CODE*********************************************************************
-    class Solution {
-    Set<String> memo = new HashSet<>();
+class Solution {
+  HashMap<Integer, Integer> map = new HashMap<>();
+  Boolean[][] dp;
 
-    public boolean canCross(int[] stones) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-        for (int i = 0; i < stones.length; i++) {
-            map.put(stones[i], i);
-        }
-        return solve(stones, map, 0, 0);
+  public boolean canCross(int[] stones) {
+
+    if (stones[1] != 1) {
+      return false;
     }
 
-    boolean solve(int[] stones, Map<Integer, Integer> map, int current_index, int last_jump) {
-        if (current_index == stones.length - 1) {
-            return true;
-        }
-        boolean result = false;
-        String key = current_index + "," + last_jump;
-        if (memo.contains(key)) {
-            return false;
-        }
+    map.clear();
 
-        for (int next_jump = last_jump - 1; next_jump <= last_jump + 1; next_jump++) {
-            if (next_jump > 0) {
-                int next_position = stones[current_index] + next_jump;
-                if (map.containsKey(next_position)) {
-                    result = result || solve(stones, map, map.get(next_position), next_jump);
-
-                }
-            }
-        }
-        memo.add(key);
-        return result;
+    for (int i = 0; i < stones.length; i++) {
+      map.put(stones[i], i);
     }
+
+    dp = new Boolean[stones.length + 1][stones.length + 1];
+
+    return dfs(stones, 0, 0);
+  }
+
+  boolean dfs(int[] nums, int idx, int prev) {
+
+    if (idx == nums.length - 1) {
+      return true;
+    }
+
+    if (dp[idx][prev] != null) {
+      return dp[idx][prev];
+    }
+
+    for (int i = -1; i <= 1; i++) {
+
+      int nextStep = prev + i;
+
+      if (nextStep <= 0) {
+        continue;
+      }
+
+      if (map.containsKey(nums[idx] + nextStep)) {
+
+        int nextIdx = map.get(nums[idx] + nextStep);
+
+        if (dfs(nums, nextIdx, nextStep)) {
+          return dp[idx][prev] = true;
+        }
+      }
+    }
+
+    return dp[idx][prev] = false;
+  }
 }

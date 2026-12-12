@@ -9,17 +9,20 @@ class Solution {
     }
     int i = 0;
     int j = 0;
+    int count = 0;
     int sum = 0;
-    int maxCount = 0;
+
     while (j < nums.length) {
       sum += nums[j];
       while (sum > goal) {
         sum -= nums[i];
         i++;
       }
-      maxCount += j - i + 1;
+
+      count += j - i + 1;
+
       j++;
     }
-    return maxCount;
+    return count;
   }
 }

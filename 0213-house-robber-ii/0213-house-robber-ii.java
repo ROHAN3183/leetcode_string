@@ -1,26 +1,27 @@
 class Solution {
-    public int rob(int[] nums) {
-        int n = nums.length;
+  Integer[] dp1;
+  Integer[] dp2;
 
-        return Math.max(robLinear(nums, n - 2, 0), robLinear(nums, n - 1, 1));
+  public int rob(int[] nums) {
+    dp1 = new Integer[nums.length + 1];
+    dp2 = new Integer[nums.length + 1];
+    int n = nums.length;
+    if (n <= 1) {
+      return nums[0];
     }
+    return Math.max(dfs(nums, 0, n - 2, dp1), dfs(nums, 1, n - 1, dp2));
+  }
 
-    int robLinear(int[] nums, int start, int end) {
-
-        int prev1 = 0;
-        int prev2 = 0;
-
-        for (int i = start; i >= end; i--) {
-
-            int take = nums[i] + prev2;
-            int skip = 0 + prev1;
-
-            int curr = Math.max(take, skip);
-            prev2 = prev1;
-            prev1 = curr;
-
-        }
-
-        return prev1;
+  int dfs(int[] arr, int idx, int end, Integer[] dp) {
+    if (idx > end) {
+      return 0;
     }
+    if (dp[idx] != null) {
+      return dp[idx];
+    }
+    int take = arr[idx] + dfs(arr, idx + 2, end, dp);
+    int nottake = dfs(arr, idx + 1, end, dp);
+
+    return dp[idx] = Math.max(take, nottake);
+  }
 }

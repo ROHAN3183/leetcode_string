@@ -1,26 +1,21 @@
 class Solution {
-    Integer[][] dp;
+  Integer[][] dp;
 
-    public int minimumTotal(List<List<Integer>> triangle) {
-        int n = triangle.size();
-        dp = new Integer[n][n];
-        return dfs(triangle, 0, 0);
+  public int minimumTotal(List<List<Integer>> triangle) {
+    dp = new Integer[triangle.size() + 1][triangle.size() + 1];
+    return dfs(triangle, 0, 0);
+  }
+
+  int dfs(List<List<Integer>> list, int row, int col) {
+    if (row == list.size()) {
+      return 0;
     }
-
-    int dfs(List<List<Integer>> triangle, int row, int col) {
-        if (row > triangle.size()) {
-            return 0;
-        }
-        if (row == triangle.size() - 1) {
-            return dp[row][col] = triangle.get(row).get(col);
-        }
-        if (dp[row][col] != null) {
-            return dp[row][col];
-        }
-
-        int step1 = triangle.get(row).get(col) + dfs(triangle, row + 1, col);
-        int step2 = triangle.get(row).get(col) + dfs(triangle, row + 1, col + 1);
-
-        return dp[row][col] = Math.min(step1, step2);
+    if (dp[row][col] != null) {
+      return dp[row][col];
     }
+    int option1 = list.get(row).get(col) + dfs(list, row + 1, col);
+    int option2 = list.get(row).get(col) + dfs(list, row + 1, col + 1);
+
+    return dp[row][col] = Math.min(option1, option2);
+  }
 }

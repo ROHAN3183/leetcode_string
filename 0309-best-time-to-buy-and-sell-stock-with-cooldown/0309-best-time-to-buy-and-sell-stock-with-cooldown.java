@@ -1,28 +1,37 @@
+
 class Solution {
     Integer[][] dp;
 
     public int maxProfit(int[] prices) {
-        dp = new Integer[prices.length + 1][prices.length + 1];
-        return dfs(prices, 0, prices.length);
+        dp = new Integer[prices.length][2];
+        return dfs(prices, 1, 0);
     }
 
-    int dfs(int[] prices, int idx, int prev) {
+    int dfs(int[] prices, int buy, int idx) {
+
         if (idx >= prices.length) {
             return 0;
         }
-        if (dp[idx][prev]!= null) {
-            return dp[idx][prev];
+
+        if (dp[idx][buy] != null) {
+            return dp[idx][buy];
         }
-        int ans = 0;
-        if (prev == prices.length) {
-            int take = 0 + dfs(prices, idx + 1, idx);
-            int nottake = 0 + dfs(prices, idx + 1, prev);
-            ans = Math.max(take, nottake);
-        } else if (prices[idx] > prices[prev]) {
-            int take = prices[idx] - prices[prev] + dfs(prices, idx + 2, prices.length);
-            int nottake = dfs(prices, idx + 1, prev);
-            ans = Math.max(take, nottake);
+
+        int profit = 0;
+
+        if (buy == 1) {
+            int take = -prices[idx] + dfs(prices, 0, idx + 1);
+            int nottake = dfs(prices, 1, idx + 1);
+
+            profit = Math.max(take, nottake);
+
+        } else {
+            int take = prices[idx] + dfs(prices, 1, idx + 2);
+            int nottake = dfs(prices, 0, idx + 1);
+
+            profit = Math.max(take, nottake);
         }
-        return dp[idx][prev] = ans;
+
+        return dp[idx][buy] = profit;
     }
 }

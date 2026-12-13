@@ -1,48 +1,65 @@
 class Solution {
-    HashMap<String, Integer> map = new HashMap<>();
+    int[][] dp;
 
     public int longestStrChain(String[] words) {
         Arrays.sort(words, (a, b) -> a.length() - b.length());
-        return dfs(words, "", 0);
+
+        dp = new int[words.length][words.length + 1];
+
+        for (int[] row : dp) {
+            Arrays.fill(row, -1);
+        }
+
+        return dfs(words, 0, -1);
     }
 
-    int dfs(String[] words, String prev, int idx) {
+    int dfs(String[] words, int idx, int prev) {
         if (idx >= words.length) {
             return 0;
         }
-        String key = prev + '#' + idx;
-        if (map.containsKey(key)) {
-            return map.get(key);
+
+        if (dp[idx][prev + 1] != -1) {
+            return dp[idx][prev + 1];
         }
+
         int take = 0;
-        if (prev.isEmpty() || isValid(words[idx], prev)) {
-            take = 1 + dfs(words, words[idx], idx + 1);
+
+        if (prev == -1) {
+            take = 1 + dfs(words, idx + 1, idx);
+        } else if (isValid(words[prev], words[idx])) {
+            take = 1 + dfs(words, idx + 1, idx);
         }
-        int nottake = dfs(words, prev, idx + 1);
-        int ans = Math.max(take, nottake);
-        map.put(key, ans);
-        return ans;
+
+        int nottake = dfs(words, idx + 1, prev);
+
+        return dp[idx][prev + 1] = Math.max(take, nottake);
     }
 
-    boolean isValid(String current, String prev) {
-        if ((current.length() - prev.length()) != 1) {
-            return false;
-        }
+    boolean isValid(String str1, String str2) {
         int i = 0;
         int j = 0;
-        boolean skipped = false;
-        while (i < prev.length() && j < current.length()) {
-            if (current.charAt(j) == prev.charAt(i)) {
-                i++;
-            } else {
-                if (skipped) {
-                    return false;
-                }
-                skipped = true;
-            }
-            j++;
 
+        if (str2.length() - str1.length() > 1 ||
+            str2.length() == str1.length()) {
+            return false;
         }
+
+        int count = 0;
+
+        while (i < str1.length() && j < str2.length()) {
+            if (str1.charAt(i) != str2.charAt(j)) {
+                count++;
+                j++;
+            } else {
+                i++;
+                j++;
+            }
+
+            if (count > 1) {
+                return false;
+            }
+        }
+
         return true;
     }
 }

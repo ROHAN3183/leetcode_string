@@ -1,26 +1,33 @@
+
 class Solution {
     Integer[][] dp;
 
     public int change(int amount, int[] coins) {
-        dp = new Integer[5001][301];
-        return dfs(coins, amount, 0);
+        dp = new Integer[coins.length][amount + 1];
+        return dfs(amount, coins, 0);
     }
 
-    int dfs(int[] coins, int amount, int idx) {
-        if (amount == 0) {
-            return 1;
-        }
+    int dfs(int amount, int[] coins, int idx) {
+
         if (idx >= coins.length) {
+            if (amount == 0) {
+                return 1;
+            }
             return 0;
         }
-        if (dp[amount][idx] != null) {
-            return dp[amount][idx];
+
+        if (dp[idx][amount] != null) {
+            return dp[idx][amount];
         }
-        if (coins[idx] > amount) {
-            return dfs(coins, amount, idx + 1);
+
+        int take = 0;
+
+        if (amount >= coins[idx]) {
+            take = dfs(amount - coins[idx], coins, idx);
         }
-        int take = dfs(coins, amount - coins[idx], idx);
-        int nottake = dfs(coins, amount, idx + 1);
-        return dp[amount][idx] = take + nottake;
+
+        int nottake = dfs(amount, coins, idx + 1);
+
+        return dp[idx][amount] = take + nottake;
     }
 }

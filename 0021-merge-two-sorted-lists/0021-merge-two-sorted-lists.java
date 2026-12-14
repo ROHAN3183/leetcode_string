@@ -7,10 +7,9 @@ class Solution {
         ListNode next = list2.next;
         temp.next = list2;
         list2 = next;
-      } else if (list1.val <= list2.val) {
+      } else {
         ListNode next = list1.next;
         temp.next = list1;
-
         list1 = next;
       }
       temp = temp.next;

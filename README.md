@@ -451,6 +451,7 @@
 | [0002-add-two-numbers](https://github.com/ROHAN3183/leetcode_string/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/ROHAN3183/leetcode_string/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0024-swap-nodes-in-pairs](https://github.com/ROHAN3183/leetcode_string/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/ROHAN3183/leetcode_string/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0061-rotate-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0061-rotate-list/) | Medium |
 | [0086-partition-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0086-partition-list/) | Medium |
@@ -473,6 +474,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/ROHAN3183/leetcode_string/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/ROHAN3183/leetcode_string/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0024-swap-nodes-in-pairs](https://github.com/ROHAN3183/leetcode_string/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0025-reverse-nodes-in-k-group](https://github.com/ROHAN3183/leetcode_string/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0206-reverse-linked-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0206-reverse-linked-list/) | Easy |
 | [0509-fibonacci-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0509-fibonacci-number/) | Easy |

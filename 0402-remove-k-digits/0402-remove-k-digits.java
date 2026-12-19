@@ -5,13 +5,11 @@ class Solution {
     }
     Stack<Integer> stack = new Stack<>();
     for (int i = 0; i < num.length(); i++) {
-      if (stack.isEmpty()) {
 
-      } else {
-        while (!stack.isEmpty() && k > 0 && stack.peek() > num.charAt(i) - '0') {
-          stack.pop();
-          k--;
-        }
+      while (!stack.isEmpty() && k > 0 && stack.peek() > num.charAt(i) - '0') {
+        stack.pop();
+        k--;
+
       }
       stack.push(num.charAt(i) - '0');
     }

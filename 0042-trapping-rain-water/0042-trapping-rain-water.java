@@ -1,23 +1,33 @@
+
 class Solution {
     public int trap(int[] height) {
-        int l_max = height[0];
-        int r_max = height[height.length - 1];
-        int[] l_prefix = new int[height.length];
-        int[] r_prefix = new int[height.length];
-        l_prefix[0] = l_max;
-        r_prefix[height.length - 1] = r_max;
-        int ans = 0;
-        for (int i = 1; i < height.length; i++) {
-            l_prefix[i] = Math.max(l_max, height[i]);
-            l_max = l_prefix[i];
+        int n = height.length;
+
+        int leftMax = height[0];
+        int rightMax = height[n - 1];
+
+        int[] leftMaxHeight = new int[n];
+        int[] rightMaxHeight = new int[n];
+
+        leftMaxHeight[0] = leftMax;
+        rightMaxHeight[n - 1] = rightMax;
+
+        int waterTrapped = 0;
+
+        for (int i = 1; i < n; i++) {
+            leftMaxHeight[i] = Math.max(leftMax, height[i]);
+            leftMax = leftMaxHeight[i];
         }
-        for (int i = height.length - 2; i >= 0; i--) {
-            r_prefix[i] = Math.max(r_max, height[i]);
-            r_max = r_prefix[i];
+
+        for (int i = n - 2; i >= 0; i--) {
+            rightMaxHeight[i] = Math.max(rightMax, height[i]);
+            rightMax = rightMaxHeight[i];
         }
-        for (int i = 0; i < height.length; i++) {
-            ans += Math.min(l_prefix[i], r_prefix[i]) - height[i];
+
+        for (int i = 0; i < n; i++) {
+            waterTrapped += Math.min(leftMaxHeight[i], rightMaxHeight[i]) - height[i];
         }
-        return ans;
+
+        return waterTrapped;
     }
 }

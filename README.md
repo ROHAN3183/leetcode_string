@@ -77,6 +77,7 @@
 | [0860-lemonade-change](https://github.com/ROHAN3183/leetcode_string/tree/main/0860-lemonade-change/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/ROHAN3183/leetcode_string/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/ROHAN3183/leetcode_string/tree/main/0904-fruit-into-baskets/) | Medium |
+| [0907-sum-of-subarray-minimums](https://github.com/ROHAN3183/leetcode_string/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/ROHAN3183/leetcode_string/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -395,6 +396,7 @@
 | [0678-valid-parenthesis-string](https://github.com/ROHAN3183/leetcode_string/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ROHAN3183/leetcode_string/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ROHAN3183/leetcode_string/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [0907-sum-of-subarray-minimums](https://github.com/ROHAN3183/leetcode_string/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/ROHAN3183/leetcode_string/tree/main/1031-maximum-sum-of-two-non-overlapping-subarrays/) | Medium |
 | [1048-longest-string-chain](https://github.com/ROHAN3183/leetcode_string/tree/main/1048-longest-string-chain/) | Medium |
@@ -559,6 +561,7 @@
 | [0496-next-greater-element-i](https://github.com/ROHAN3183/leetcode_string/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/ROHAN3183/leetcode_string/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0907-sum-of-subarray-minimums](https://github.com/ROHAN3183/leetcode_string/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/ROHAN3183/leetcode_string/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -574,6 +577,7 @@
 | [0402-remove-k-digits](https://github.com/ROHAN3183/leetcode_string/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/ROHAN3183/leetcode_string/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0907-sum-of-subarray-minimums](https://github.com/ROHAN3183/leetcode_string/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/ROHAN3183/leetcode_string/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Queue
 | Problem Name | Difficulty |

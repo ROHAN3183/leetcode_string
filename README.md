@@ -24,6 +24,7 @@
 | [0078-subsets](https://github.com/ROHAN3183/leetcode_string/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/ROHAN3183/leetcode_string/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0085-maximal-rectangle/) | Hard |
 | [0088-merge-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0090-subsets-ii/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
@@ -115,6 +116,7 @@
 | [0048-rotate-image](https://github.com/ROHAN3183/leetcode_string/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
+| [0085-maximal-rectangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0085-maximal-rectangle/) | Hard |
 | [0130-surrounded-regions](https://github.com/ROHAN3183/leetcode_string/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/ROHAN3183/leetcode_string/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/0542-01-matrix/) | Medium |
@@ -367,6 +369,7 @@
 | [0062-unique-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/ROHAN3183/leetcode_string/tree/main/0070-climbing-stairs/) | Easy |
 | [0072-edit-distance](https://github.com/ROHAN3183/leetcode_string/tree/main/0072-edit-distance/) | Medium |
+| [0085-maximal-rectangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0085-maximal-rectangle/) | Hard |
 | [0118-pascals-triangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0120-triangle/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ROHAN3183/leetcode_string/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -550,6 +553,7 @@
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/ROHAN3183/leetcode_string/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/ROHAN3183/leetcode_string/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0085-maximal-rectangle/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0402-remove-k-digits](https://github.com/ROHAN3183/leetcode_string/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/ROHAN3183/leetcode_string/tree/main/0496-next-greater-element-i/) | Easy |
@@ -566,6 +570,7 @@
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/ROHAN3183/leetcode_string/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/ROHAN3183/leetcode_string/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0085-maximal-rectangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0085-maximal-rectangle/) | Hard |
 | [0402-remove-k-digits](https://github.com/ROHAN3183/leetcode_string/tree/main/0402-remove-k-digits/) | Medium |
 | [0496-next-greater-element-i](https://github.com/ROHAN3183/leetcode_string/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0503-next-greater-element-ii/) | Medium |

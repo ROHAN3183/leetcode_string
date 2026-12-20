@@ -1,48 +1,48 @@
 class Solution {
-    public int largestRectangleArea(int[] heights) {
-        int n=heights.length;
-        int max_area=Integer.MIN_VALUE;
-        int[] NSR=nearestSmallerToRight(heights,n);
-        int[] NSL=nearestSmallerToLeft(heights,n);
-        for(int i=0;i<n;i++){
-           int width=NSR[i]-NSL[i]-1;
-           int area=width*heights[i];
-           max_area=Math.max(area,max_area);
-        }
-        return max_area;
+  public int largestRectangleArea(int[] heights) {
+    int max = 0;
+    int[] left = prevSmaller(heights);
+    int[] right = nextSmaller(heights);
+    for (int i = 0; i < heights.length; i++) {
+      int area = heights[i] * (right[i] - left[i] - 1);
+      max = Math.max(max, area);
     }
-    private int[] nearestSmallerToLeft(int []heights,int n){
-        Stack<Integer> stack=new Stack<>();
-        int [] NSL= new int[n];
-        for(int i=0;i<n;i++){
-            while(!stack.isEmpty() && heights[stack.peek()]>=heights[i]){
-                stack.pop();
-            }
-            if(stack.isEmpty()){
-                NSL[i]=-1;
-            }
-            else{
-                NSL[i]=stack.peek();
-            }
-            stack.push(i);
-        }
-        return NSL;
+    return max;
+  }
+
+  int[] nextSmaller(int[] heights) {
+    Stack<Integer> stack = new Stack<>();
+    int[] ans = new int[heights.length];
+
+    for (int i = heights.length - 1; i >= 0; i--) {
+      while (!stack.isEmpty() && heights[stack.peek()] >= heights[i]) {
+        stack.pop();
+      }
+
+      if (stack.size() > 0) {
+        ans[i] = stack.peek();
+      } else {
+        ans[i] = heights.length;
+      }
+      stack.push(i);
     }
-    private int[] nearestSmallerToRight(int []heights,int n){
-        Stack<Integer> stack=new Stack<>();
-        int [] NSR= new int[n];
-        for(int i=n-1;i>=0;i--){
-            while(!stack.isEmpty() &&  heights[stack.peek()]>=heights[i]){
-                stack.pop();
-            }
-            if(stack.isEmpty()){
-                NSR[i]=n;
-            }
-            else{
-                NSR[i]=stack.peek();
-            }
-            stack.push(i);
-        }
-        return NSR;
+    return ans;
+  }
+
+  int[] prevSmaller(int[] heights) {
+    Stack<Integer> stack = new Stack<>();
+    int[] ans = new int[heights.length];
+    for (int i = 0; i < heights.length; i++) {
+      while (!stack.isEmpty() && heights[stack.peek()] >= heights[i]) {
+        stack.pop();
+      }
+      if (stack.size() > 0) {
+        ans[i] = stack.peek();
+      } else {
+        ans[i] = -1;
+      }
+      stack.push(i);
     }
+    return ans;
+  }
 }

@@ -1,137 +1,100 @@
+
 class Solution {
+
+    public int[] nextGreater(int[] nums) {
+        int n = nums.length;
+        int[] ans = new int[n];
+        Stack<Integer> st = new Stack<>();
+
+        for (int i = n - 1; i >= 0; i--) {
+            while (!st.isEmpty() && nums[st.peek()] <= nums[i]) {
+                st.pop();
+            }
+
+            ans[i] = st.isEmpty() ? n : st.peek();
+            st.push(i);
+        }
+
+        return ans;
+    }
+
+    public int[] prevGreater(int[] nums) {
+        int n = nums.length;
+        int[] ans = new int[n];
+        Stack<Integer> st = new Stack<>();
+
+        for (int i = 0; i < n; i++) {
+            while (!st.isEmpty() && nums[st.peek()] < nums[i]) {
+                st.pop();
+            }
+
+            ans[i] = st.isEmpty() ? -1 : st.peek();
+            st.push(i);
+        }
+
+        return ans;
+    }
+
+    public int[] nextSmaller(int[] nums) {
+        int n = nums.length;
+        int[] ans = new int[n];
+        Stack<Integer> st = new Stack<>();
+
+        for (int i = n - 1; i >= 0; i--) {
+            while (!st.isEmpty() && nums[st.peek()] >= nums[i]) {
+                st.pop();
+            }
+
+            ans[i] = st.isEmpty() ? n : st.peek();
+            st.push(i);
+        }
+
+        return ans;
+    }
+
+    public int[] prevSmaller(int[] nums) {
+        int n = nums.length;
+        int[] ans = new int[n];
+        Stack<Integer> st = new Stack<>();
+
+        for (int i = 0; i < n; i++) {
+            while (!st.isEmpty() && nums[st.peek()] > nums[i]) {
+                st.pop();
+            }
+
+            ans[i] = st.isEmpty() ? -1 : st.peek();
+            st.push(i);
+        }
+
+        return ans;
+    }
+
     public long subArrayRanges(int[] nums) {
-        return maxSubarray(nums) - minSubarray(nums);
-    }
 
-    long minSubarray(int[] nums) {
+        int n = nums.length;
 
-        int[] left = PSE(nums);
-        int[] right = NSEEqual(nums);
+        int[] ng = nextGreater(nums);
+        int[] pg = prevGreater(nums);
 
-        long sum = 0;
+        int[] ns = nextSmaller(nums);
+        int[] ps = prevSmaller(nums);
 
-        for (int i = 0; i < nums.length; i++) {
-            sum = sum + (long) nums[i]
-                    * (i - left[i])
-                    * (right[i] - i);
+        long maxSum = 0;
+        long minSum = 0;
+
+        for (int i = 0; i < n; i++) {
+
+            long left = i - pg[i];
+            long right = ng[i] - i;
+
+            maxSum += (long) nums[i] * left * right;
+
+            left = i - ps[i];
+            right = ns[i] - i;
+
+            minSum += (long) nums[i] * left * right;
         }
 
-        return sum;
-    }
-
-    long maxSubarray(int[] nums) {
-
-        int[] left = PGE(nums);
-        int[] right = NGEEqual(nums);
-
-        long sum = 0;
-
-        for (int i = 0; i < nums.length; i++) {
-            sum = sum + (long) nums[i]
-                    * (i - left[i])
-                    * (right[i] - i);
-        }
-
-        return sum;
-    }
-
-    // Previous Smaller Element
-    int[] PSE(int[] nums) {
-
-        Stack<Integer> stack = new Stack<>();
-        int[] left = new int[nums.length];
-
-        for (int i = 0; i < nums.length; i++) {
-
-            while (!stack.isEmpty() &&
-                    nums[stack.peek()] >= nums[i]) {
-                stack.pop();
-            }
-
-            if (stack.isEmpty()) {
-                left[i] = -1;
-            } else {
-                left[i] = stack.peek();
-            }
-
-            stack.push(i);
-        }
-
-        return left;
-    }
-
-    // Next Smaller or Equal Element
-    int[] NSEEqual(int[] nums) {
-
-        Stack<Integer> stack = new Stack<>();
-        int[] right = new int[nums.length];
-
-        for (int i = nums.length - 1; i >= 0; i--) {
-
-            while (!stack.isEmpty() &&
-                    nums[stack.peek()] > nums[i]) {
-                stack.pop();
-            }
-
-            if (stack.isEmpty()) {
-                right[i] = nums.length;
-            } else {
-                right[i] = stack.peek();
-            }
-
-            stack.push(i);
-        }
-
-        return right;
-    }
-
-    // Previous Greater Element
-    int[] PGE(int[] nums) {
-
-        Stack<Integer> stack = new Stack<>();
-        int[] left = new int[nums.length];
-
-        for (int i = 0; i < nums.length; i++) {
-
-            while (!stack.isEmpty() &&
-                    nums[stack.peek()] <= nums[i]) {
-                stack.pop();
-            }
-
-            if (stack.isEmpty()) {
-                left[i] = -1;
-            } else {
-                left[i] = stack.peek();
-            }
-
-            stack.push(i);
-        }
-
-        return left;
-    }
-
-    // Next Greater or Equal Element
-    int[] NGEEqual(int[] nums) {
-
-        Stack<Integer> stack = new Stack<>();
-        int[] right = new int[nums.length];
-
-        for (int i = nums.length - 1; i >= 0; i--) {
-
-            while (!stack.isEmpty() &&
-                    nums[stack.peek()] < nums[i]) {
-                stack.pop();
-            }
-
-            if (stack.isEmpty()) {
-                right[i] = nums.length;
-            } else {
-                right[i] = stack.peek();
-            }
-
-            stack.push(i);
-        }
-
-        return right;
+        return maxSum - minSum;
     }
 }

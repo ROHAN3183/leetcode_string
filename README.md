@@ -39,6 +39,7 @@
 | [0130-surrounded-regions](https://github.com/ROHAN3183/leetcode_string/tree/main/0130-surrounded-regions/) | Medium |
 | [0134-gas-station](https://github.com/ROHAN3183/leetcode_string/tree/main/0134-gas-station/) | Medium |
 | [0135-candy](https://github.com/ROHAN3183/leetcode_string/tree/main/0135-candy/) | Hard |
+| [0136-single-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/ROHAN3183/leetcode_string/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/ROHAN3183/leetcode_string/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -174,6 +175,7 @@
 | ------- | ------- |
 | [0078-subsets](https://github.com/ROHAN3183/leetcode_string/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0090-subsets-ii/) | Medium |
+| [0136-single-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0137-single-number-ii/) | Medium |
 | [0268-missing-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0268-missing-number/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/ROHAN3183/leetcode_string/tree/main/0371-sum-of-two-integers/) | Medium |

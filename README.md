@@ -22,6 +22,7 @@
 | [0056-merge-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/ROHAN3183/leetcode_string/tree/main/0057-insert-interval/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0075-sort-colors](https://github.com/ROHAN3183/leetcode_string/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/ROHAN3183/leetcode_string/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/ROHAN3183/leetcode_string/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -269,6 +270,7 @@
 | [0015-3sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0015-3sum/) | Medium |
 | [0047-permutations-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0047-permutations-ii/) | Medium |
 | [0056-merge-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/ROHAN3183/leetcode_string/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0088-merge-sorted-array/) | Easy |
 | [0148-sort-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/ROHAN3183/leetcode_string/tree/main/0169-majority-element/) | Easy |
@@ -292,6 +294,7 @@
 | [0031-next-permutation](https://github.com/ROHAN3183/leetcode_string/tree/main/0031-next-permutation/) | Medium |
 | [0042-trapping-rain-water](https://github.com/ROHAN3183/leetcode_string/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0061-rotate-list/) | Medium |
+| [0075-sort-colors](https://github.com/ROHAN3183/leetcode_string/tree/main/0075-sort-colors/) | Medium |
 | [0086-partition-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0086-partition-list/) | Medium |
 | [0088-merge-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/ROHAN3183/leetcode_string/tree/main/0125-valid-palindrome/) | Easy |
@@ -476,6 +479,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/ROHAN3183/leetcode_string/tree/main/0075-sort-colors/) | Medium |
 | [0455-assign-cookies](https://github.com/ROHAN3183/leetcode_string/tree/main/0455-assign-cookies/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -906,4 +910,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/ROHAN3183/leetcode_string/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/ROHAN3183/leetcode_string/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->

@@ -167,6 +167,7 @@
 | [0002-add-two-numbers](https://github.com/ROHAN3183/leetcode_string/tree/main/0002-add-two-numbers/) | Medium |
 | [0048-rotate-image](https://github.com/ROHAN3183/leetcode_string/tree/main/0048-rotate-image/) | Medium |
 | [0062-unique-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0062-unique-paths/) | Medium |
+| [0069-sqrtx](https://github.com/ROHAN3183/leetcode_string/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/ROHAN3183/leetcode_string/tree/main/0070-climbing-stairs/) | Easy |
 | [0268-missing-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0268-missing-number/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/ROHAN3183/leetcode_string/tree/main/0371-sum-of-two-integers/) | Medium |
@@ -348,6 +349,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/ROHAN3183/leetcode_string/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/ROHAN3183/leetcode_string/tree/main/0069-sqrtx/) | Easy |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -928,4 +930,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ROHAN3183/leetcode_string/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/ROHAN3183/leetcode_string/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->

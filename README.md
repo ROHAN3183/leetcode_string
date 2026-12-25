@@ -63,6 +63,7 @@
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ROHAN3183/leetcode_string/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0322-coin-change](https://github.com/ROHAN3183/leetcode_string/tree/main/0322-coin-change/) | Medium |
 | [0403-frog-jump](https://github.com/ROHAN3183/leetcode_string/tree/main/0403-frog-jump/) | Hard |
+| [0410-split-array-largest-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ROHAN3183/leetcode_string/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -151,6 +152,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0410-split-array-largest-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/ROHAN3183/leetcode_string/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/ROHAN3183/leetcode_string/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -330,6 +332,7 @@
 | [0134-gas-station](https://github.com/ROHAN3183/leetcode_string/tree/main/0134-gas-station/) | Medium |
 | [0135-candy](https://github.com/ROHAN3183/leetcode_string/tree/main/0135-candy/) | Hard |
 | [0402-remove-k-digits](https://github.com/ROHAN3183/leetcode_string/tree/main/0402-remove-k-digits/) | Medium |
+| [0410-split-array-largest-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/ROHAN3183/leetcode_string/tree/main/0455-assign-cookies/) | Easy |
 | [0561-array-partition](https://github.com/ROHAN3183/leetcode_string/tree/main/0561-array-partition/) | Easy |
@@ -360,6 +363,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0268-missing-number/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/ROHAN3183/leetcode_string/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0410-split-array-largest-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0540-single-element-in-a-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/ROHAN3183/leetcode_string/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/ROHAN3183/leetcode_string/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -421,6 +425,7 @@
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ROHAN3183/leetcode_string/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0322-coin-change](https://github.com/ROHAN3183/leetcode_string/tree/main/0322-coin-change/) | Medium |
 | [0403-frog-jump](https://github.com/ROHAN3183/leetcode_string/tree/main/0403-frog-jump/) | Hard |
+| [0410-split-array-largest-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0494-target-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0494-target-sum/) | Medium |

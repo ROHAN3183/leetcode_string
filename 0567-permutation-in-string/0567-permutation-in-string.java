@@ -1,27 +1,32 @@
 class Solution {
-  public boolean checkInclusion(String p, String s) {
+  public boolean checkInclusion(String s1, String s2) {
     int[] freq = new int[26];
 
-    for (int i = 0; i < p.length(); i++) {
-      freq[p.charAt(i) - 'a']++;
+    for (int i = 0; i < s1.length(); i++) {
+      freq[s1.charAt(i) - 'a']++;
     }
+
     int i = 0;
     int j = 0;
-    int k = p.length();
-    while (j < s.length()) {
-      freq[s.charAt(j) - 'a']--;
-      if (j - i + 1 == k) {
-        boolean isvalid = true;
-        for (int x = 0; x < 26; x++) {
-          if (freq[x] != 0) {
-            isvalid = false;
+
+    while (j < s2.length()) {
+      int[] temp = freq.clone();
+      if (j - i + 1 == s1.length()) {
+
+        for (int k = i; k <= j; k++) {
+          temp[s2.charAt(k) - 'a']--;
+        }
+
+        boolean valid = true;
+        for (int k = 0; k < 26; k++) {
+          if (temp[k] != 0) {
+            valid = false;
             break;
           }
         }
-        if (isvalid) {
+        if (valid) {
           return true;
         }
-        freq[s.charAt(i) - 'a']++;
         i++;
       }
       j++;

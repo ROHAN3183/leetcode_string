@@ -24,6 +24,7 @@
 | [0056-merge-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/ROHAN3183/leetcode_string/tree/main/0057-insert-interval/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/ROHAN3183/leetcode_string/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/ROHAN3183/leetcode_string/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
@@ -132,6 +133,7 @@
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/ROHAN3183/leetcode_string/tree/main/0048-rotate-image/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0074-search-a-2d-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
 | [0085-maximal-rectangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0085-maximal-rectangle/) | Hard |
 | [0130-surrounded-regions](https://github.com/ROHAN3183/leetcode_string/tree/main/0130-surrounded-regions/) | Medium |
@@ -357,6 +359,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/ROHAN3183/leetcode_string/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/ROHAN3183/leetcode_string/tree/main/0069-sqrtx/) | Easy |
+| [0074-search-a-2d-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/ROHAN3183/leetcode_string/tree/main/0162-find-peak-element/) | Medium |

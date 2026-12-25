@@ -1,11 +1,14 @@
 class Solution {
   public String reverseWords(String s) {
     String[] str = s.trim().split("\\s+");
-    String ans = "";
+    StringBuilder ans = new StringBuilder();
+
     reverse(str);
+
     for (int i = 0; i < str.length; i++) {
-      ans = ans + str[i] + " ";
+      ans.append(str[i]).append(" ");
     }
+
     return ans.substring(0, ans.length() - 1);
   }
 
@@ -20,6 +23,5 @@ class Solution {
       i++;
       j--;
     }
-    return;
   }
 }

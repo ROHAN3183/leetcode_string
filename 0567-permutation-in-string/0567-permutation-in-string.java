@@ -11,11 +11,9 @@ class Solution {
 
     while (j < s2.length()) {
 
-      if (j - i + 1 == s1.length()) {
+      freq[s2.charAt(j) - 'a']--;
 
-        for (int k = i; k <= j; k++) {
-          freq[s2.charAt(k) - 'a']--;
-        }
+      if (j - i + 1 == s1.length()) {
 
         boolean valid = true;
 
@@ -26,16 +24,11 @@ class Solution {
             break;
           }
         }
-        for (int k = 0; k < 26; k++) {
-          freq[k] = 0;
-        }
-        for (int k = 0; k < s1.length(); k++) {
-          freq[s1.charAt(k) - 'a']++;
-        }
 
         if (valid) {
           return true;
         }
+        freq[s2.charAt(i) - 'a']++;
 
         i++;
       }

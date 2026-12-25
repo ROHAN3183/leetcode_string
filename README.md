@@ -58,6 +58,7 @@
 | [0216-combination-sum-iii](https://github.com/ROHAN3183/leetcode_string/tree/main/0216-combination-sum-iii/) | Medium |
 | [0229-majority-element-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0229-majority-element-ii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/ROHAN3183/leetcode_string/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0240-search-a-2d-matrix-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0268-missing-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0283-move-zeroes/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/ROHAN3183/leetcode_string/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -138,6 +139,7 @@
 | [0085-maximal-rectangle](https://github.com/ROHAN3183/leetcode_string/tree/main/0085-maximal-rectangle/) | Hard |
 | [0130-surrounded-regions](https://github.com/ROHAN3183/leetcode_string/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/ROHAN3183/leetcode_string/tree/main/0200-number-of-islands/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0542-01-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/ROHAN3183/leetcode_string/tree/main/0733-flood-fill/) | Easy |
 | [0778-swim-in-rising-water](https://github.com/ROHAN3183/leetcode_string/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -364,6 +366,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/ROHAN3183/leetcode_string/tree/main/0162-find-peak-element/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0268-missing-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0268-missing-number/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/ROHAN3183/leetcode_string/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -391,6 +394,7 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0148-sort-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/ROHAN3183/leetcode_string/tree/main/0169-majority-element/) | Easy |
+| [0240-search-a-2d-matrix-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ROHAN3183/leetcode_string/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 ## Segment Tree
 | Problem Name | Difficulty |

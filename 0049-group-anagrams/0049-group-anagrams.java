@@ -1,19 +1,39 @@
 class Solution {
-    public List<List<String>> groupAnagrams(String[] strs) {
-        Map<String, List<String>> map = new HashMap<>();
+  public List<List<String>> groupAnagrams(String[] strs) {
 
-        for (String str : strs) {
-            char[] charArray = str.toCharArray();
-            Arrays.sort(charArray);
-            String sortedStr = new String(charArray);
+    List<List<String>> result = new ArrayList<>();
+    HashMap<String, List<Integer>> map = new HashMap<>();
 
-            if (!map.containsKey(sortedStr)) {
-                map.put(sortedStr, new ArrayList<>());
-            }
+    for (int i = 0; i < strs.length; i++) {
 
-            map.get(sortedStr).add(str);
-        }
+      char[] chars = strs[i].toCharArray();
+      Arrays.sort(chars);
+      String ans = "";
 
-        return new ArrayList<>(map.values());
+      for (int j = 0; j < chars.length; j++) {
+        ans += chars[j];
+      }
+
+      if (map.containsKey(ans)) {
+        List<Integer> list = map.get(ans);
+        list.add(i);
+        map.put(ans, list);
+      } else if (!map.containsKey(ans)) {
+        List<Integer> list = new ArrayList<>();
+        list.add(i);
+        map.put(ans, list);
+      }
     }
+
+    for (Map.Entry<String, List<Integer>> entrySet : map.entrySet()) {
+      List<String> temp = new ArrayList<>();
+
+      List<Integer> list = entrySet.getValue();
+      for (int i : list) {
+        temp.add(strs[i]);
+      }
+      result.add(new ArrayList<>(temp));
+    }
+    return result;
+  }
 }

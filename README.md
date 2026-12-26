@@ -18,6 +18,7 @@
 | [0046-permutations](https://github.com/ROHAN3183/leetcode_string/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0047-permutations-ii/) | Medium |
 | [0048-rotate-image](https://github.com/ROHAN3183/leetcode_string/tree/main/0048-rotate-image/) | Medium |
+| [0049-group-anagrams](https://github.com/ROHAN3183/leetcode_string/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/ROHAN3183/leetcode_string/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/ROHAN3183/leetcode_string/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/ROHAN3183/leetcode_string/tree/main/0055-jump-game/) | Medium |
@@ -202,6 +203,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ROHAN3183/leetcode_string/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0049-group-anagrams](https://github.com/ROHAN3183/leetcode_string/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0076-minimum-window-substring](https://github.com/ROHAN3183/leetcode_string/tree/main/0076-minimum-window-substring/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ROHAN3183/leetcode_string/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
@@ -250,6 +252,7 @@
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ROHAN3183/leetcode_string/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0022-generate-parentheses](https://github.com/ROHAN3183/leetcode_string/tree/main/0022-generate-parentheses/) | Medium |
+| [0049-group-anagrams](https://github.com/ROHAN3183/leetcode_string/tree/main/0049-group-anagrams/) | Medium |
 | [0072-edit-distance](https://github.com/ROHAN3183/leetcode_string/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/ROHAN3183/leetcode_string/tree/main/0076-minimum-window-substring/) | Hard |
 | [0079-word-search](https://github.com/ROHAN3183/leetcode_string/tree/main/0079-word-search/) | Medium |
@@ -290,6 +293,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0015-3sum/) | Medium |
 | [0047-permutations-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0047-permutations-ii/) | Medium |
+| [0049-group-anagrams](https://github.com/ROHAN3183/leetcode_string/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/ROHAN3183/leetcode_string/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0088-merge-sorted-array/) | Easy |

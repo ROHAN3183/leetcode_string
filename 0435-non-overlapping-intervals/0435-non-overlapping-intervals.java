@@ -1,6 +1,6 @@
 class Solution {
     public int eraseOverlapIntervals(int[][] arr) {
-        Arrays.sort(arr, (a, b) -> Integer.compare(a[0], b[0]));
+        Arrays.sort(arr, (a, b) -> Integer.compare(a[1], b[1]));
 
         int start = arr[0][0];
         int end = arr[0][1];

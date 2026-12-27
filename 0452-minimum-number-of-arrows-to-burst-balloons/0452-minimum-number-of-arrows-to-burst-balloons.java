@@ -1,33 +1,27 @@
 class Solution {
-    public int findMinArrowShots(int[][] points) {
-
-        int n=points.length;
-
-        Arrays.sort(points,(a,b)->Integer.compare(a[0],b[0]));
-
-        int currentStart=points[0][0];
-        int currentEnd=points[0][1];
-
-        int count=1;
-
-
-        for(int i=1;i<n;i++){
-
-            int nextStart=points[i][0];
-            int nextEnd=points[i][1];
-
-            if(currentEnd < nextStart){ // non overlapping 
-                count++;
-                currentStart=nextStart;
-                currentEnd=nextEnd;
+    public int findMinArrowShots(int[][] arr) {
+        Arrays.sort(arr, (a, b) -> {
+            if (a[0] == b[0]) {
+                return Integer.compare(b[1], a[1]);
             }
-            else if(currentStart <= nextEnd){// overlapping
-                
-                currentStart=Math.max(currentStart,nextStart);
-                currentEnd=Math.min(currentEnd,nextEnd);
+            return Integer.compare(a[0], b[0]);
+        });
+
+        int start = arr[0][0];
+        int end = arr[0][1];
+        int ans = 1;
+        int i = 1;
+        while (i < arr.length) {
+
+            if (end >= arr[i][0]) {
+                end = Math.min(end, arr[i][1]);
+
+            } else {
+                ans++;
+                end = arr[i][1];
             }
+            i++;
         }
-        return count;
-        
+        return ans;
     }
 }

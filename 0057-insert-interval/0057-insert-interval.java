@@ -1,25 +1,34 @@
 class Solution {
     public int[][] insert(int[][] intervals, int[] newInterval) {
-        int n=intervals.length;
-        List<int[]>list=new ArrayList<>();
-        int i=0;
+        if (intervals.length <= 0) {
+            return new int[][] { newInterval };
+        }
+        List<int[]> result = new ArrayList<>();
 
-        while(i<n && intervals[i][1]< newInterval[0]){ // non overlapping
-            list.add(intervals[i]);
-            i++;
+        int i = 0;
+
+        if (i < intervals.length) {
+
+            while (i < intervals.length && newInterval[0] > intervals[i][1]) {
+                result.add(new int[] { intervals[i][0], intervals[i][1] });
+                i++;
+            }
+
         }
 
-        while(i<n && intervals[i][0] <= newInterval[1]){ // overlapping
-            newInterval[0]=Math.min(intervals[i][0],newInterval[0]);
-            newInterval[1]=Math.max(intervals[i][1],newInterval[1]);
+        while (i < intervals.length && intervals[i][0] <= newInterval[1] && newInterval[0] <= intervals[i][1]) {
+            newInterval[0] = Math.min(newInterval[0], intervals[i][0]);
+            newInterval[1] = Math.max(newInterval[1], intervals[i][1]);
             i++;
         }
-        list.add(newInterval);
+        result.add(new int[] { newInterval[0], newInterval[1] });
 
-        while(i<n){ // rest element
-            list.add(intervals[i]);
+        while (i < intervals.length) {
+
+            result.add(new int[] { intervals[i][0], intervals[i][1] });
             i++;
         }
-        return list.toArray(new int[list.size()][]);
+        return result.toArray(new int[0][]);
+
     }
 }

@@ -1,24 +1,26 @@
 class Solution {
-    public int[][] merge(int[][] arr) {
-        ArrayList<int[]> list = new ArrayList<>();
-        Arrays.sort(arr, (a, b) -> Integer.compare(a[0], b[0]));
-        int[] interval = new int[] { arr[0][0], arr[0][1] };
-        for (int i = 1; i < arr.length; i++) {
-            if (arr[i][0] <= interval[1] && interval[0] <= arr[i][1]) {
-                int min_start = Math.min(arr[i][0], interval[0]);
-                int max_end = Math.max(arr[i][1], interval[1]);
-                interval[0] = min_start;
-                interval[1] = max_end;
+    public int[][] merge(int[][] intervals) {
+        Arrays.sort(intervals, (a, b) -> Integer.compare(a[0], b[0]));
+        List<int[]> result = new ArrayList<>();
 
+        int start = intervals[0][0];
+        int end = intervals[0][1];
+        int i = 0;
+        while (i < intervals.length) {
+
+            if (start <= intervals[i][1] && end >= intervals[i][0]) {
+
+                start = Math.min(start, intervals[i][0]);
+                end = Math.max(end, intervals[i][1]);
             } else {
-                list.add(new int[] { interval[0], interval[1] });
-                interval[0] = arr[i][0];
-                interval[1] = arr[i][1];
-
+                result.add(new int[] { start, end });
+                start = intervals[i][0];
+                end = intervals[i][1];
             }
+            i++;
         }
-        list.add(new int[] { interval[0], interval[1] });
+        result.add(new int[] { start, end });
 
-        return list.toArray(new int[list.size()][]);
+        return result.toArray(new int[0][]);
     }
 }

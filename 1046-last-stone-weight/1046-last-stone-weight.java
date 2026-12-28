@@ -1,26 +1,24 @@
 class Solution {
     public int lastStoneWeight(int[] stones) {
-        PriorityQueue<Integer> maxHeap = new PriorityQueue<>(Collections.reverseOrder());
+        PriorityQueue<Integer> pq = new PriorityQueue<>((a, b) -> Integer.compare(b, a));
+
         for (int i = 0; i < stones.length; i++) {
-            maxHeap.offer(stones[i]);
+            pq.offer(stones[i]);
         }
-        while (maxHeap.size() > 2) {
-            int first = maxHeap.poll();
-            int second = maxHeap.poll();
-            if (first > second) {
-                maxHeap.offer(first - second);
+
+        while (!pq.isEmpty()) {
+            if (pq.size() == 1) {
+                return pq.peek();
+            } else {
+                int first = pq.poll();
+                int second = pq.poll();
+
+                if (first - second > 0) {
+                    pq.offer(first - second);
+                }
             }
         }
-        if (maxHeap.size() >= 2) {
-            int first = maxHeap.poll();
-            int second = maxHeap.poll();
-            if (first > second) {
-                maxHeap.offer(first - second);
-            }
-        }
-        if (maxHeap.isEmpty()) {
-            return 0;
-        }
-        return maxHeap.peek();
+        return 0;
+
     }
 }

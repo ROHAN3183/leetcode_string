@@ -1,24 +1,32 @@
 class Solution {
     public int[] topKFrequent(int[] nums, int k) {
-        int result[]=new int[k];
-        HashMap<Integer,Integer>map=new HashMap<>();
-        PriorityQueue<Map.Entry<Integer,Integer>> maxHeap=new PriorityQueue<>
-        ((a,b)->b.getValue()-a.getValue());
-        int n=nums.length;
 
-        for(int i=0;i<n;i++){
-            map.put(nums[i],map.getOrDefault(nums[i],0)+1);
+        HashMap<Integer, Integer> map = new HashMap<>();
+        PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> Integer.compare(a[1], b[1]));
 
-        }
-        
-        for(Map.Entry<Integer,Integer> entry:map.entrySet()){
-            maxHeap.add(entry);
+        for (int i = 0; i < nums.length; i++) {
+            map.put(nums[i], map.getOrDefault(nums[i], 0) + 1);
         }
 
-        for(int i=0;i<k;i++){
-            Map.Entry<Integer,Integer> entry=maxHeap.poll();
-            result[i]=entry.getKey();
+        for (Map.Entry<Integer, Integer> entry : map.entrySet()) {
+
+            int key = entry.getKey();
+            int val = entry.getValue();
+
+            pq.offer(new int[] { key, val });
+
+            while (pq.size() > k) {
+                pq.poll();
+            }
+
         }
-    return result;
+        int[] ans = new int[k];
+        int idx = 0;
+        while (!pq.isEmpty()) {
+            int[] node = pq.poll();
+            ans[idx++] = node[0];
+
+        }
+        return ans;
     }
 }

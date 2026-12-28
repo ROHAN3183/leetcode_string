@@ -1,25 +1,43 @@
 class Solution {
+
+    class Pair {
+        Character key;
+        int freq;
+
+        Pair(Character key, int freq) {
+            this.key = key;
+            this.freq = freq;
+        }
+    }
+
     public String frequencySort(String s) {
-        PriorityQueue<Map.Entry<Character,Integer>>maxHeap=new PriorityQueue<>((a,b)->b.getValue()-a.getValue());
-        HashMap<Character,Integer> map=new HashMap<>();
-        StringBuilder str=new StringBuilder();
-        for(int i=0;i<s.length();i++){
-            char ch=s.charAt(i);
-            map.put(ch,map.getOrDefault(ch,0)+1);
+        HashMap<Character, Integer> map = new HashMap<>();
+        PriorityQueue<Pair> pq = new PriorityQueue<>((a, b) -> Integer.compare(b.freq, a.freq));
+        String ans = "";
+
+        for (int i = 0; i < s.length(); i++) {
+            map.put(s.charAt(i), map.getOrDefault(s.charAt(i), 0) + 1);
         }
 
-        for(Map.Entry<Character,Integer>entry: map.entrySet()){
-            maxHeap.offer(entry);
+        for (Map.Entry<Character, Integer> entry : map.entrySet()) {
+            Character key = entry.getKey();
+            int value = entry.getValue();
 
+            pq.offer(new Pair(key, value));
         }
-        while(!maxHeap.isEmpty()){
-            Map.Entry<Character, Integer> entry = maxHeap.poll();
-            char ch =entry.getKey();
-            int n=entry.getValue();
-            for(int i=0;i<n;i++){
-                str.append(ch);
+
+        while (!pq.isEmpty()) {
+
+            Pair node = pq.poll();
+            Character key = node.key;
+            int freq = node.freq;
+
+            for (int i = 0; i < freq; i++) {
+                ans += key;
             }
+
         }
-        return str.toString();
+
+        return ans;
     }
 }

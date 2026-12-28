@@ -1,47 +1,53 @@
-import java.util.AbstractMap;
 class Solution {
-    public String reorganizeString(String s) {
-        int n=s.length();
-        int []freq=new int [26];
+    class Pair {
+        char ch;
+        int freq;
 
-        for(int i=0;i<n;i++){
-            char ch=s.charAt(i);
-            freq[ch-'a']++;
-            if(freq[ch-'a']>(n+1)/2){
+        Pair(char ch, int freq) {
+            this.ch = ch;
+            this.freq = freq;
+        }
+    }
+
+    public String reorganizeString(String s) {
+        PriorityQueue<Pair> pq = new PriorityQueue<>((a, b) -> Integer.compare(b.freq, a.freq));
+        int[] freq = new int[26];
+        String ans = "";
+        for (int i = 0; i < s.length(); i++) {
+            freq[s.charAt(i) - 'a']++;
+        }
+        int n = (s.length() + 1) / 2;
+
+        for (int i = 0; i < 26; i++) {
+            if (freq[i] > n) {
                 return "";
             }
         }
-        PriorityQueue<Map.Entry<Character,Integer>>maxHeap=new PriorityQueue<>((a,b)->b.getValue()-a.getValue());
-        StringBuilder result=new StringBuilder();
-        for(int i=0;i<26;i++){
-            if(freq[i]>0){
-                char ch=(char)('a'+i);
-                maxHeap.add(new AbstractMap.SimpleEntry<>(ch,freq[i]));
+
+        for (int i = 0; i < 26; i++) {
+            if (freq[i] > 0) {
+                pq.offer(new Pair((char) ('a' + i), freq[i]));
             }
         }
 
-        while(maxHeap.size()>=2){
-            Map.Entry<Character,Integer> current=maxHeap.poll();
-            Map.Entry<Character,Integer> next=maxHeap.poll();
+        while (pq.size() >= 2) {
 
-            result.append(current.getKey());
-            result.append(next.getKey());
+            Pair first = pq.poll();
+            Pair second = pq.poll();
 
-            if(current.getValue()>1){
-                int newvalueC=current.getValue()-1;
-                maxHeap.add(new AbstractMap.SimpleEntry<>(current.getKey(),newvalueC));
+            ans += first.ch + "" + second.ch;
+
+            if (first.freq - 1 > 0) {
+                pq.offer(new Pair(first.ch, first.freq - 1));
             }
-            if(next.getValue()>1){
-                int newvalueN=next.getValue()-1;
-                maxHeap.add(new AbstractMap.SimpleEntry<>(next.getKey(),newvalueN));
+            if (second.freq - 1 > 0) {
+                pq.offer(new Pair(second.ch, second.freq - 1));
             }
 
-
         }
-        while(!maxHeap.isEmpty()){
-            Map.Entry<Character,Integer>rest=maxHeap.poll();
-            result.append(rest.getKey());
+        if (pq.size() > 0) {
+            ans += pq.poll().ch;
         }
-        return result.toString();
+        return ans;
     }
 }

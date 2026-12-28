@@ -67,6 +67,7 @@
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ROHAN3183/leetcode_string/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0322-coin-change](https://github.com/ROHAN3183/leetcode_string/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/ROHAN3183/leetcode_string/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/ROHAN3183/leetcode_string/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0403-frog-jump](https://github.com/ROHAN3183/leetcode_string/tree/main/0403-frog-jump/) | Hard |
 | [0410-split-array-largest-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0416-partition-equal-subset-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0416-partition-equal-subset-sum/) | Medium |
@@ -695,6 +696,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/ROHAN3183/leetcode_string/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/ROHAN3183/leetcode_string/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/ROHAN3183/leetcode_string/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/ROHAN3183/leetcode_string/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0743-network-delay-time](https://github.com/ROHAN3183/leetcode_string/tree/main/0743-network-delay-time/) | Medium |

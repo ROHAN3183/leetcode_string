@@ -331,6 +331,7 @@
 | [0229-majority-element-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/ROHAN3183/leetcode_string/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/ROHAN3183/leetcode_string/tree/main/0268-missing-number/) | Easy |
+| [0295-find-median-from-data-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/ROHAN3183/leetcode_string/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/ROHAN3183/leetcode_string/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -368,6 +369,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/ROHAN3183/leetcode_string/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/ROHAN3183/leetcode_string/tree/main/0283-move-zeroes/) | Easy |
+| [0295-find-median-from-data-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0443-string-compression](https://github.com/ROHAN3183/leetcode_string/tree/main/0443-string-compression/) | Medium |
 | [0455-assign-cookies](https://github.com/ROHAN3183/leetcode_string/tree/main/0455-assign-cookies/) | Easy |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0522-longest-uncommon-subsequence-ii/) | Medium |
@@ -709,6 +711,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/ROHAN3183/leetcode_string/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0215-kth-largest-element-in-an-array](https://github.com/ROHAN3183/leetcode_string/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/ROHAN3183/leetcode_string/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0295-find-median-from-data-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/ROHAN3183/leetcode_string/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/ROHAN3183/leetcode_string/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ROHAN3183/leetcode_string/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
@@ -1007,6 +1010,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0295-find-median-from-data-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Bidirectional Search
@@ -1061,6 +1065,7 @@
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0295-find-median-from-data-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |

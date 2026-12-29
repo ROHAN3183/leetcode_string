@@ -1,51 +1,30 @@
 class MedianFinder {
-    private PriorityQueue<Integer> maxHeap=new PriorityQueue<>(Collections.reverseOrder());
-   private  PriorityQueue<Integer> minHeap=new PriorityQueue<>();
+    PriorityQueue<Integer> pq_max;
+    PriorityQueue<Integer> pq_min;
 
     public MedianFinder() {
-        
+        pq_max = new PriorityQueue<>((a, b) -> Integer.compare(b, a));
+        pq_min = new PriorityQueue<>();
     }
-    
+
     public void addNum(int num) {
-        if(maxHeap.isEmpty()){
-            maxHeap.add(num);
+        if (pq_max.isEmpty() || pq_max.peek() > num) {
+            pq_max.add(num);
+        } else {
+            pq_min.add(num);
         }
-        else if(minHeap.isEmpty()){
-            minHeap.add(num);
+
+        if (pq_max.size() > pq_min.size() + 1) {
+            pq_min.add(pq_max.poll());
+        } else if (pq_max.size() < pq_min.size()) {
+            pq_max.add(pq_min.poll());
         }
-        else if (minHeap.size()==maxHeap.size()){
-            minHeap.add(num);
-            if(minHeap.size()>maxHeap.size()){
-                int value=minHeap.poll();
-                maxHeap.add(value);
-            }
-        }
-        else if(minHeap.size()<maxHeap.size()){
-            minHeap.add(num);
-        }
-        
     }
-    
+
     public double findMedian() {
-        int size1=minHeap.size();
-        int size2=maxHeap.size();
-        int size=size1+size2;
-        double result=0;
-
-        if(size%2==0){
-            result=(minHeap.peek()+maxHeap.peek())/2.0;
+        if (pq_min.size() == pq_max.size()) {
+            return (pq_max.peek() + pq_min.peek()) / 2.0;
         }
-        else{
-            result=maxHeap.peek();
-        }
-
-        return result;
+        return pq_max.peek();
     }
 }
-
-/**
- * Your MedianFinder object will be instantiated and called as such:
- * MedianFinder obj = new MedianFinder();
- * obj.addNum(num);
- * double param_2 = obj.findMedian();
- */

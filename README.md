@@ -285,6 +285,7 @@
 | [0139-word-break](https://github.com/ROHAN3183/leetcode_string/tree/main/0139-word-break/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/ROHAN3183/leetcode_string/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0242-valid-anagram](https://github.com/ROHAN3183/leetcode_string/tree/main/0242-valid-anagram/) | Easy |
+| [0257-binary-tree-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0257-binary-tree-paths/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/ROHAN3183/leetcode_string/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0402-remove-k-digits](https://github.com/ROHAN3183/leetcode_string/tree/main/0402-remove-k-digits/) | Medium |
@@ -637,6 +638,7 @@
 | [0226-invert-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0226-invert-binary-tree/) | Easy |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0257-binary-tree-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0257-binary-tree-paths/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/ROHAN3183/leetcode_string/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -882,6 +884,7 @@
 | [0226-invert-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0226-invert-binary-tree/) | Easy |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0257-binary-tree-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0257-binary-tree-paths/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0450-delete-node-in-a-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -919,6 +922,7 @@
 | [0226-invert-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0226-invert-binary-tree/) | Easy |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0257-binary-tree-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0257-binary-tree-paths/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0450-delete-node-in-a-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -976,6 +980,7 @@
 | [0113-path-sum-ii](https://github.com/ROHAN3183/leetcode_string/tree/main/0113-path-sum-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/ROHAN3183/leetcode_string/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/ROHAN3183/leetcode_string/tree/main/0216-combination-sum-iii/) | Medium |
+| [0257-binary-tree-paths](https://github.com/ROHAN3183/leetcode_string/tree/main/0257-binary-tree-paths/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/ROHAN3183/leetcode_string/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0494-target-sum](https://github.com/ROHAN3183/leetcode_string/tree/main/0494-target-sum/) | Medium |
 ## Memoization

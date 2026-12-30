@@ -1,18 +1,22 @@
 class Solution {
     public boolean isBalanced(TreeNode root) {
-        if(check(root)!=-1)return true;
-        return false;
-        
-    }
-    int check(TreeNode root){
-        if(root==null){
-            return 0;
+        int[] ans = dfs(root);
+        if (ans[0] == 0) {
+            return false;
         }
-        int leftHeight=check(root.left);
-        if(leftHeight==-1)return -1;
-        int rightHeight=check(root.right);
-        if(rightHeight==-1)return -1;
-        if(Math.abs(leftHeight-rightHeight)>1)return -1;
-        return Math.max(leftHeight,rightHeight)+1;
+        return true;
+    }
+
+    int[] dfs(TreeNode root) {
+        if (root == null) {
+            return new int[] { 1, 0 };
+        }
+        int[] left = dfs(root.left);
+        int[] right = dfs(root.right);
+
+        if (left[0] == 0 || right[0] == 0 || Math.abs(left[1] - right[1]) > 1) {
+            return new int[] { 0, 1 + Math.max(left[1], right[1]) };
+        }
+        return new int[] { 1, 1 + Math.max(left[1], right[1]) };
     }
 }

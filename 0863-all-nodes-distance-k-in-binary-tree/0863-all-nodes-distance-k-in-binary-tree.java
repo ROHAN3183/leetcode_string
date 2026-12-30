@@ -2,11 +2,7 @@ class Solution {
     HashMap<TreeNode, List<TreeNode>> map;
 
     public List<Integer> distanceK(TreeNode root, TreeNode target, int k) {
-        if (k == 0) {
-            List<Integer> list = new ArrayList<>();
-            list.add(target.val);
-            return list;
-        }
+
         map = new HashMap<>();
         dfs(root, null);
         return bfs(target, k);

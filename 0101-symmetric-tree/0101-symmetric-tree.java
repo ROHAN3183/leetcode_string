@@ -1,4 +1,3 @@
-
 class Solution {
     public boolean isSymmetric(TreeNode root) {
         return dfs(root, root);
@@ -8,18 +7,17 @@ class Solution {
         if (p == null && q == null) {
             return true;
         }
-        if (p == null || q == null) {
+        if (p != null && q == null) {
             return false;
         }
+        if (p == null && q != null) {
+            return false;
+        }
+
         if (p.val != q.val) {
             return false;
         }
-        if (!dfs(p.left, q.right)) {
-            return false;
-        }
-        if (!dfs(p.right, q.left)) {
-            return false;
-        }
-        return true;
+        return dfs(p.left, q.right) && dfs(p.right, q.left);
+
     }
 }

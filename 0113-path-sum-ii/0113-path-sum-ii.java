@@ -8,13 +8,12 @@ class Solution {
         return result;
     }
 
-    void dfs(TreeNode root, int targetSum, List<Integer> list) {
+    void dfs(TreeNode root, int target, List<Integer> list) {
         if (root == null) {
             return;
         }
         if (root.left == null && root.right == null) {
-
-            if (targetSum - root.val == 0) {
+            if (target - root.val == 0) {
                 list.add(root.val);
                 result.add(new ArrayList<>(list));
                 list.remove(list.size() - 1);
@@ -22,11 +21,11 @@ class Solution {
             }
             return;
         }
-
         list.add(root.val);
-        dfs(root.left, targetSum - root.val, list);
 
-        dfs(root.right, targetSum - root.val, list);
+        dfs(root.left, target - root.val, list);
+        dfs(root.right, target - root.val, list);
+
         list.remove(list.size() - 1);
 
         return;

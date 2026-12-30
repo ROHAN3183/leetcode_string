@@ -14,12 +14,9 @@ class Solution {
         int left = Math.max(0, dfs(root.left));
         int right = Math.max(0, dfs(root.right));
 
-        int max1 = root.val + left + right;
-        int max2 = root.val + left;
-        int max3 = root.val + right;
+        max = Math.max(max, root.val + left + right);
 
-        max = Math.max(max, Math.max(max1, Math.max(max2, max3)));
+        return root.val + Math.max(left, right);
 
-        return Math.max(max2, max3);
     }
 }

@@ -660,6 +660,7 @@
 | [0841-keys-and-rooms](https://github.com/ROHAN3183/leetcode_string/tree/main/0841-keys-and-rooms/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0886-possible-bipartition](https://github.com/ROHAN3183/leetcode_string/tree/main/0886-possible-bipartition/) | Medium |
+| [0938-range-sum-of-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/ROHAN3183/leetcode_string/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [0951-flip-equivalent-binary-trees](https://github.com/ROHAN3183/leetcode_string/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
@@ -902,6 +903,7 @@
 | [0701-insert-into-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0938-range-sum-of-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ROHAN3183/leetcode_string/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0993-cousins-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -942,6 +944,7 @@
 | [0701-insert-into-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0938-range-sum-of-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0938-range-sum-of-bst/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ROHAN3183/leetcode_string/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0993-cousins-in-binary-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0993-cousins-in-binary-tree/) | Easy |
@@ -975,6 +978,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/ROHAN3183/leetcode_string/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/ROHAN3183/leetcode_string/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0938-range-sum-of-bst](https://github.com/ROHAN3183/leetcode_string/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |

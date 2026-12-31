@@ -1,30 +1,23 @@
 class Solution {
-    public boolean findTarget(TreeNode root, int k) {
-        List<Integer> list = new ArrayList<>();
-        dfs(root, list);
-        int i = 0;
-        int j = list.size() - 1;
-        while (i < j) {
-            int sum = list.get(i) + list.get(j);
-            if (sum == k) {
-                return true;
-            } else if (sum > k) {
-                j--;
-            } else if (sum < k) {
-                i++;
-            }
-        }
-        return false;
+    Set<Integer> set;
 
+    public boolean findTarget(TreeNode root, int k) {
+        set = new HashSet<>();
+        return dfs(root, k);
     }
 
-    void dfs(TreeNode root, List<Integer> list) {
+    boolean dfs(TreeNode root, int k) {
         if (root == null) {
-            return;
+            return false;
         }
-        dfs(root.left, list);
-        list.add(root.val);
-        dfs(root.right,list);
-        return;
+        boolean left = dfs(root.left, k);
+
+        if (set.contains(k - root.val)) {
+            return true;
+        }
+        set.add(root.val);
+        boolean right = dfs(root.right, k);
+
+        return left || right;
     }
 }

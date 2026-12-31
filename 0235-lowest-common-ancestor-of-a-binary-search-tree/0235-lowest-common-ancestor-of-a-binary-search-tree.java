@@ -1,19 +1,14 @@
 class Solution {
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
-        int a = Math.min(p.val, q.val);
-        int b = Math.max(p.val, q.val);
-        return dfs(root, a, b);
-    }
-
-    TreeNode dfs(TreeNode root, int p, int q) {
-        if (root.val > p && root.val < q) {
+        if (root == null) {
+            return null;
+        }
+        if (root.val > p.val && root.val < q.val) {
             return root;
-        }
-        if (root.val < p) {
-            return dfs(root.right, p, q);
-        }
-        if (root.val > q) {
-            return dfs(root.left, p, q);
+        } else if (root.val > p.val && root.val > q.val) {
+            return lowestCommonAncestor(root.left, p, q);
+        } else if (root.val < p.val && root.val < q.val) {
+            return lowestCommonAncestor(root.right, p, q);
         }
         return root;
     }

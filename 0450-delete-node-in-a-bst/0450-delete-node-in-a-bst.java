@@ -1,44 +1,34 @@
-
 class Solution {
     public TreeNode deleteNode(TreeNode root, int key) {
-        return dfs(root, key);
-    }
-
-    TreeNode dfs(TreeNode root, int key) {
         if (root == null) {
             return null;
         }
 
-        if (key < root.val) {
-            root.left = dfs(root.left, key);
-        }
-        else if (key > root.val) {
-            root.right = dfs(root.right, key);
-        }
-        else {
+        if (root.val == key) {
             if (root.left == null && root.right == null) {
                 return null;
-            }
-            else if (root.left == null) {
+            } else if (root.left == null) {
                 return root.right;
-            }
-            else if (root.right == null) {
+            } else if (root.right == null) {
                 return root.left;
+            } else {
+                TreeNode node = InorderSucessor(root.right);
+                root.val = node.val;
+                root.right = deleteNode(root.right, node.val);
             }
-            else {
-                root.val = InorderSuccessor(root.right);
-                root.right = dfs(root.right, root.val);
-            }
-        }
 
+        } else if (root.val < key) {
+            root.right = deleteNode(root.right, key);
+        } else {
+            root.left = deleteNode(root.left, key);
+        }
         return root;
     }
 
-    int InorderSuccessor(TreeNode root) {
+    TreeNode InorderSucessor(TreeNode root) {
         while (root.left != null) {
             root = root.left;
         }
-
-        return root.val;
+        return root;
     }
 }

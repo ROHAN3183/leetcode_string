@@ -1,7 +1,7 @@
 class Solution {
-    TreeNode prev = null;
     TreeNode first = null;
     TreeNode second = null;
+    TreeNode prev = null;
 
     public void recoverTree(TreeNode root) {
         dfs(root);

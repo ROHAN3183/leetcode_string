@@ -1,33 +1,35 @@
 class Solution {
     public int numEnclaves(int[][] grid) {
-        int n = grid.length;
-        int m = grid[0].length;
-        boolean[][] visited = new boolean[n][m];
-        int count = 0;
-        for (int i = 0; i < m; i++) {
-            if (grid[0][i] == 1 && !visited[0][i]) {
-                dfs(grid, visited, 0, i);
+        // 1.Row
+        for (int i = 0; i < grid[0].length; i++) {
+            if (grid[0][i] == 1) {
+                dfs(grid, 0, i);
             }
         }
-        for (int i = 0; i < m; i++) {
-            if (grid[n - 1][i] == 1 && !visited[n - 1][i]) {
-                dfs(grid, visited, n - 1, i);
+        //2.Last
+        for (int i = 0; i < grid[0].length; i++) {
+            if (grid[grid.length - 1][i] == 1) {
+                dfs(grid, grid.length - 1, i);
             }
         }
-        for (int i = 0; i < n; i++) {
-            if (grid[i][0] == 1 && !visited[i][0]) {
-                dfs(grid, visited, i, 0);
+        //3.First Col
+        for (int i = 0; i < grid.length; i++) {
+            if (grid[i][0] == 1) {
+                dfs(grid, i, 0);
             }
         }
-        for (int i = 0; i < n; i++) {
-            if (grid[i][m - 1] == 1 && !visited[i][m - 1]) {
-                dfs(grid, visited, i, m - 1);
+        //4.Last Col
+        for (int i = 0; i < grid.length; i++) {
+            if (grid[i][grid[0].length - 1] == 1) {
+                dfs(grid, i, grid[0].length - 1);
             }
         }
 
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
-                if (grid[i][j] == 1 && !visited[i][j]) {
+        int count = 0;
+
+        for (int i = 0; i < grid.length; i++) {
+            for (int j = 0; j < grid[0].length; j++) {
+                if (grid[i][j] == 1) {
                     count++;
                 }
             }
@@ -35,23 +37,16 @@ class Solution {
         return count;
     }
 
-    void dfs(int[][] grid, boolean[][] visited, int i, int j) {
-
-        int n = grid.length;
-        int m = grid[0].length;
-
-        if (i < 0 || i >= n || j < 0 || j >= m || visited[i][j] || grid[i][j] == 0) {
+    void dfs(int[][] grid, int i, int j) {
+        if (i < 0 || i >= grid.length || j < 0 || j >= grid[0].length || grid[i][j] == 0) {
             return;
         }
+        grid[i][j] = 0;
 
-        if (grid[i][j] == 1) {
-            visited[i][j] = true;
-        }
-
-        dfs(grid, visited, i - 1, j);
-        dfs(grid, visited, i + 1, j);
-        dfs(grid, visited, i, j - 1);
-        dfs(grid, visited, i, j + 1);
+        dfs(grid, i + 1, j);
+        dfs(grid, i - 1, j);
+        dfs(grid, i, j - 1);
+        dfs(grid, i, j + 1);
 
         return;
     }

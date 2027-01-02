@@ -1,39 +1,40 @@
 class Solution {
-  public boolean checkInclusion(String s1, String s2) {
-    int[] freq = new int[26];
+    public boolean checkInclusion(String s1, String s2) {
 
-    for (int i = 0; i < s1.length(); i++) {
-      freq[s1.charAt(i) - 'a']++;
-    }
+        int i = 0;
+        int j = 0;
+        int[] freq = new int[26];
 
-    int i = 0;
-    int j = 0;
+        while (j < s2.length()) {
+            freq[s2.charAt(j) - 'a']++;
 
-    while (j < s2.length()) {
+            if (j - i + 1 == s1.length()) {
 
-      freq[s2.charAt(j) - 'a']--;
+                for (int k = 0; k < s1.length(); k++) {
+                    freq[s1.charAt(k) - 'a']--;
+                }
+                boolean isvalid = true;
 
-      if (j - i + 1 == s1.length()) {
+                for (int k = 0; k < freq.length; k++) {
+                    if (freq[k] > 0) {
+                        isvalid = false;
+                        break;
+                    }
+                }
+                if (isvalid) {
+                    return true;
+                }
 
-        boolean valid = true;
+                for (int k = 0; k < s1.length(); k++) {
+                    freq[s1.charAt(k) - 'a']++;
+                }
 
-        for (int k = 0; k < 26; k++) {
+                freq[s2.charAt(i) - 'a']--;
+                i++;
 
-          if (freq[k] != 0) {
-            valid = false;
-            break;
-          }
+            }
+            j++;
         }
-
-        if (valid) {
-          return true;
-        }
-        freq[s2.charAt(i) - 'a']++;
-
-        i++;
-      }
-      j++;
+        return false;
     }
-    return false;
-  }
 }
